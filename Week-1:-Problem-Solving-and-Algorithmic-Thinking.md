@@ -1,5 +1,7 @@
 # Assignment Week 1: Maze Solving
 
+Summary of Lab: This introduction lab uses the website https://blockly.games/maze to guide us through basic "block coding" in order to create a Java Script program to get out of increasingly more difficult mazes. 
+
 *** 
 # Readings and Video Notes
 
@@ -28,4 +30,22 @@ A maze can be solved using various types of algorithms.
 
 ## Strategies for Problem Solving - Reading Notes
 
+Quotes and Notes from `Think Like a Programmer: An Introduction to Creative Problem Solving`
 
+* For programmers, problem-solving is "writing an original program that performs a particular set of tasks and meets all stated constraints." 
+* Problems include constraints, and the solutions have to take those constraints into consideration. However, sometimes constraints are presented in such a way that they obscure the solutions we could be using. Take the problem below into consideration: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/59feba4c-986c-44a1-a7a2-58811977daa2)
+
+* If the option of being able to take an item back to the other side of the river again had been made explicit, the problem would be much easier to solve. 
+* Re-stating our options in neutral terms can help clarify and reveal the true possibilities and constraints of the problem. 
+* Even sliding tiles and sudoku puzzles can be solved using a series of particular steps and strategies. It's all about `patterns` and `analogies`. Looking for the most difficult constraint first can help when beginning to solve a problem. 
+
+Overall, When Problem Solving: 
+* Always Have a Plan: While it may require alteration, knowing where you intend to go will help you keep progress and lessen frustration. 
+* Restate the Problem: Changing your perspective can enlighten new possibilities, especially when simplifying the constraints. 
+* Divide the Problem: Make small steps and phases that make a bigger problem seem like various smaller, more manageable ones. 
+* Start with What You Know: What are your givens vs. assumptions? 
+* Reduce the Problem: Add or remove constraints to come up with a problem that you can solve. This similar problem may yield helpful insights. 
+* Look for Analogies: Have you seen a similar problem before? Could previous solutions provide insight? 
+* Don't Get Frustrated: Take a step back if needed! 
