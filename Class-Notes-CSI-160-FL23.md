@@ -22,6 +22,7 @@ Algorithm: A finite set of executable instructions
 8/31/23
 * Python is a scripting language
 * Uses an interpreter to interpret the code and provide feedback 
+* `Assumptions help simplify the instructions you are executing`
 * Need to create a project in PyCharm
 * H:Drive - Protected network drive that is a partition of another
 > Today I created a folder in the H Drive for campus access (can use viewportal remotely). 
