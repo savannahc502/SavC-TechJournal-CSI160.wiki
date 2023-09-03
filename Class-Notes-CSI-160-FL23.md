@@ -5,7 +5,7 @@ Note to Self: A copy of these notes should be in personal Google Drive.
 8/28/23
 
 _**Software:**_
-* PyCharm (Where Coding Occurs) vs. Interpreter (Reads It)
+* PyCharm (Where Coding Occurs) vs. Interpreter (Python Language) (Reads It)
 * PyCharm: Jetbrains
 * PyCharm is a Interactive Development Environment (IDE)
 * Interpreter: Python.org
