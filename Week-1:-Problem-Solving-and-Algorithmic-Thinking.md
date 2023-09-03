@@ -24,9 +24,9 @@ Algorithms are judged on two criteria: `Correctness & Efficiency`. Efficiency is
 
 A maze can be solved using various types of algorithms. 
 
-1. **The Random Approach**: Random directions, and turn when at dead ends. Simple to implement, but is very inefficient. 
-2. **Follow the Right Wall**: Go straight, and at turns always take the rightmost option. Turn 180 degrees at dead ends. This is fast, however not always correct. 
-3. **Tremaux's Algorithm**: As you walk down the maze, draw a line on the path. At a dead end, turn around and walk back the way you came. At a junction you've not seen before, take any new path. At junction you have been to before: if you are on a new path, turn back the way you came; f you are on a path you've marked before, take a new path if you can. Never go down a path already marked with two lines. When your path reaches a junction, you choose an exit.
+1. **_The Random Approach_**: Random directions, and turn when at dead ends. Simple to implement, but is very inefficient. 
+2. **_Follow the Right Wall_**: Go straight, and at turns always take the rightmost option. Turn 180 degrees at dead ends. This is fast, however not always correct. 
+3. **_Tremaux's Algorithm_**: As you walk down the maze, draw a line on the path. At a dead end, turn around and walk back the way you came. At a junction you've not seen before, take any new path. At junction you have been to before: if you are on a new path, turn back the way you came; f you are on a path you've marked before, take a new path if you can. Never go down a path already marked with two lines. When your path reaches a junction, you choose an exit.
 
 ## Strategies for Problem Solving - Reading Notes
 
@@ -42,10 +42,10 @@ Quotes and Notes from `Think Like a Programmer: An Introduction to Creative Prob
 * Even sliding tiles and sudoku puzzles can be solved using a series of particular steps and strategies. It's all about `patterns` and `analogies`. Looking for the most difficult constraint first can help when beginning to solve a problem. 
 
 Overall, When Problem Solving: 
-* Always Have a Plan: While it may require alteration, knowing where you intend to go will help you keep progress and lessen frustration. 
-* Restate the Problem: Changing your perspective can enlighten new possibilities, especially when simplifying the constraints. 
-* Divide the Problem: Make small steps and phases that make a bigger problem seem like various smaller, more manageable ones. 
-* Start with What You Know: What are your givens vs. assumptions? 
-* Reduce the Problem: Add or remove constraints to come up with a problem that you can solve. This similar problem may yield helpful insights. 
-* Look for Analogies: Have you seen a similar problem before? Could previous solutions provide insight? 
-* Don't Get Frustrated: Take a step back if needed! 
+* _**Always Have a Plan**_: While it may require alteration, knowing where you intend to go will help you keep progress and lessen frustration. 
+* **_Restate the Problem_**: Changing your perspective can enlighten new possibilities, especially when simplifying the constraints. 
+* _**Divide the Problem**_: Make small steps and phases that make a bigger problem seem like various smaller, more manageable ones. 
+* **_Start with What You Know_**: What are your givens vs. assumptions? 
+* _**Reduce the Problem**_: Add or remove constraints to come up with a problem that you can solve. This similar problem may yield helpful insights. 
+* _**Look for Analogies**_: Have you seen a similar problem before? Could previous solutions provide insight? 
+* _**Don't Get Frustrated**_: Take a step back if needed! 
