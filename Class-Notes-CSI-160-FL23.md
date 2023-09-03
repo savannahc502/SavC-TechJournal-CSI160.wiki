@@ -12,8 +12,7 @@ _**Software:**_
 
 Compiled vs. Interpreted (Scripting) Language 
 * Compiled language has to go through a compiler with binary code so that it can be fed through a processor. 
-* Interpreted language turns the computer into a “server”
-> A server provides the information, and the computer/PC displays it.
+* Interpreted language turns the computer into a “server” --> A server provides the information, and the computer/PC displays it.
 
 Algorithm: A finite set of executable instructions
 > `Givens, Assumptions, Goal` → Who executes Algorithms? 
