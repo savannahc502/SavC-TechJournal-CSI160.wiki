@@ -6,8 +6,8 @@ Note to Self: A copy of these notes should be in personal Google Drive.
 
 _**Software:**_
 * PyCharm (Where Coding Occurs) vs. Interpreter (Reads It)
-> PyCharm: Jetbrains
->> PyCharm is a Interactive Development Environment (IDE)
+* PyCharm: Jetbrains
+* PyCharm is a Interactive Development Environment (IDE)
 * Interpreter: Python.org
 
 Compiled vs. Interpreted (Scripting) Language 
