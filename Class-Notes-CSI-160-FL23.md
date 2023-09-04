@@ -26,3 +26,8 @@ Algorithm: A finite set of executable instructions
 * Need to create a project in PyCharm
 * H:Drive - Protected network drive that is a partition of another
 > Today I created a folder in the H Drive for campus access (can use viewportal remotely). 
+
+*** 
+
+9/4/23
+
