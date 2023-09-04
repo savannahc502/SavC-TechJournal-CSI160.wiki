@@ -31,4 +31,8 @@ Algorithm: A finite set of executable instructions
 
 9/4/23
 
+Python OSINT and Good Information:
 https://www.w3schools.com/python/
+
+***
+
