@@ -36,3 +36,8 @@ https://www.w3schools.com/python/
 
 ***
 
+9/7/23
+
+Continued taking notes in the "introduction.py" code file. See code page for notes
+
+***
