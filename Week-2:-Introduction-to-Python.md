@@ -43,3 +43,17 @@ The meaning of an operator will change based on what data type of values are nex
 ![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/4e8a10ec-d6a1-4944-9fd9-b905ae939a4a)
 
 _**Storing Values in Variables**_
+
+A `variable` is how you can store a single value in Python. 
+* `cat = 10` would assign the integer 10 to the variable cat. 
+* After assigning a value to the variable, you can use that variable in expressions. 
+* Re-writing the variable with a new value later is called `overwriting`
+
+_**Variable Names Rules:**_ 
+
+1. It can be only one word. 
+2. It can use only letters, numbers, and the underscore (_) character. 
+3. It can't begin with a number. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/bfb96189-419a-4bee-bbcb-b00ccf2a6baf)
+
