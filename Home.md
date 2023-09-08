@@ -7,6 +7,8 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 
 [[Week 1: Problem Solving and Algorithmic Thinking]]
 
+[[Week 2: Introduction to Python]]
+
 ***
 
 Useful Links: 
