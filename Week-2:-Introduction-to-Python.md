@@ -57,3 +57,25 @@ _**Variable Names Rules:**_
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/bfb96189-419a-4bee-bbcb-b00ccf2a6baf)
 
+Integers and Floats Video: https://www.youtube.com/watch?v=khKv-8q7YmY
+
+_**Your First Program**_ 
+* To see basic functions and notes on them, go to https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/introduction.py 
+
+_**Understanding Variable Types:**_ 
+* https://www.youtube.com/watch?v=KrToaEvDzdk
+
+# Introducing Python Chapter 2 Notes
+
+Lubanovic, Bill. Introducing Python Modern Computing in Simple Packages. Vol. 2, O’Reilly, 2020. 
+* An `object` in Python is a data chunk that contains a `type`, a `unique ID`, a `value`, and a `reference count`. 
+***
+Data `Types`: The categories in which data in Python can be organized. Examples are below.
+
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/67bc91b3-2ead-4895-a5e0-300c4734b17f)
+
+* `Mutability` refers to the ability to change the data value (2, 2.5, etc) 
+* `Values` refer to the data being literal or a variable (2.5 vs cat). Literal values are numbers like integers and floats, whereas variable are names that are case sensitive. 
+* In Python, you can assign a value to variable. This is called assignment, which is when you use the equal (=) sign. 
+* Variables in Python are simply references to a data, not the data itself. 
+* You can assign a value to more than one variable by writing "cat = dog = 2" 
