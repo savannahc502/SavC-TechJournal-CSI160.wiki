@@ -9,6 +9,8 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 
 [[Week 2: Introduction to Python]]
 
+[[Week 3: Functions & Binary / Hex Number Systems]]
+
 ***
 
 Useful Links: 
