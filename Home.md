@@ -14,3 +14,4 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 ***
 
 Useful Links: 
+* https://progate.com/python/study/1/1#/2
