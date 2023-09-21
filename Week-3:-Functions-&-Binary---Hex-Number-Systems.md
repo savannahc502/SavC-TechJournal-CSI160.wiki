@@ -2,7 +2,24 @@
 
 ## Functions 
 
+Introduction to Functions Video (Watch up to 10:30): https://www.youtube.com/watch?v=9Os0o3wzS_I 
 
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/16815fae-24cb-4887-a0d8-46131c38d477)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/bc9dbadc-6b4f-4c4c-b12a-cf6ced788cdd)
+
+**How to Comment Functions**
+* All functions must start with a docstring (triple double-quote marks) that includes a one sentence description (a paragraph if complicated), a list of arguments and the usage, the return value usage and type, assumptions and conditions, and errors (though class has not covered this yet). 
+
+An example below from Canvas: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/261de824-1979-4600-bdf3-39a06805678f)
+
+**Math Module**
+* Python Documentation: https://docs.python.org/3/library/math.html
+
+**Built in Functions**
+* Python Documentation: https://docs.python.org/3/library/functions.html
 
 ## Binary & Hexadecimal Numbers: 
 
@@ -57,6 +74,7 @@ Videos:
 * Adding Binary Numbers: https://www.youtube.com/watch?v=RgklPQ8rbkg
 * Hexadecimal System: https://www.youtube.com/watch?v=4EJay-6Bioo 
 * Converting between Binary and Hexadecimal: https://www.youtube.com/watch?v=8T4F7WboWPQ 
+* Floating Point Numbers: https://www.youtube.com/watch?v=PZRI1IfStY0
 
 
 **For now, skipping negative binary numbers: revisit later in time**
@@ -67,3 +85,7 @@ Negative binary numbers use two's complement. The explanation below was copied f
 "The idea behind two’s complement is this: It would be very convenient if the representation of a number plus the representation of its negation added up to 0. For example, since 3 added to -3 is 0, it would be nice if the binary representation of 3 plus the binary representation of -3 added up to 0. We already know what the binary representation of 3 is 11. Let’s imagine that we have an 8-bit computer (rather than 32- or 64-bit), just to make this example easier. Then, including the leading 0’s, 3 would be represented as 00000011. Now, how could we represent -3 so that its representation added to 00000011 would be 0, that is 00000000?
 
 Notice that if we “flip” all of the bits in the representation of 3, we get 11111100. Moreover, 00000011 + 11111100 = 11111111. If we add one more to this we get 11111111 + 00000001 and when we do the addition with carries we get 100000000; a 1 followed by eight 0’s. If the computer is only using eight bits to represent each number then that leftmost ninth bit will not be recorded! So, what will be saved is just the lower eight bits, 00000000, which is 0. So, to represent -3, we can simply take the representation of 3, flip the bits, and then add 1 to that. (Try it out to make sure that you see how this works.) In general, the representation of a negative number in the two’s complement system involves flipping the bits of the positive number and then adding 1." 
+
+**Floating Points**
+
+Python Documentation: https://docs.python.org/3/tutorial/floatingpoint.html 
