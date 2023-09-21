@@ -1,5 +1,9 @@
 # Feedback Readings for Week 3: Functions Notes
 
+## Functions 
+
+
+
 ## Binary & Hexadecimal Numbers: 
 
 <html><body>
@@ -39,11 +43,27 @@ F | 15 | 1111
 </body>
 </html>
 
-* Some computer languages use 0x or 0X to represent base 16 hexadecimal numbers, and letters can be uppercase or lowercase. 
+* `0x is the prefix for hexadecimal numbers, and 0b is the prefix for binary numbers.`
 * Hexadecimal digits all have their own corresponding four-digit binary code. You can use this to easily convert between the two.
 
-![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/940577ea-146e-47f7-937a-867178b9d3ae)
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/5e79e380-88e5-4f7b-968a-e7b9774f61f2)
+* Image from Khan Academy 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/aedbc7d5-4735-46cf-937f-906930b0b064)
+* Image from Khan Academy 
 
 Videos: 
 * Binary System: https://www.youtube.com/watch?v=ku4KOFQ-bB4
 * Adding Binary Numbers: https://www.youtube.com/watch?v=RgklPQ8rbkg
+* Hexadecimal System: https://www.youtube.com/watch?v=4EJay-6Bioo 
+* Converting between Binary and Hexadecimal: https://www.youtube.com/watch?v=8T4F7WboWPQ 
+
+
+**For now, skipping negative binary numbers: revisit later in time**
+* https://www.youtube.com/watch?v=lKTsv6iVxV4 
+
+Negative binary numbers use two's complement. The explanation below was copied from my Canvas Classroom and is not my original work: 
+
+"The idea behind two’s complement is this: It would be very convenient if the representation of a number plus the representation of its negation added up to 0. For example, since 3 added to -3 is 0, it would be nice if the binary representation of 3 plus the binary representation of -3 added up to 0. We already know what the binary representation of 3 is 11. Let’s imagine that we have an 8-bit computer (rather than 32- or 64-bit), just to make this example easier. Then, including the leading 0’s, 3 would be represented as 00000011. Now, how could we represent -3 so that its representation added to 00000011 would be 0, that is 00000000?
+
+Notice that if we “flip” all of the bits in the representation of 3, we get 11111100. Moreover, 00000011 + 11111100 = 11111111. If we add one more to this we get 11111111 + 00000001 and when we do the addition with carries we get 100000000; a 1 followed by eight 0’s. If the computer is only using eight bits to represent each number then that leftmost ninth bit will not be recorded! So, what will be saved is just the lower eight bits, 00000000, which is 0. So, to represent -3, we can simply take the representation of 3, flip the bits, and then add 1 to that. (Try it out to make sure that you see how this works.) In general, the representation of a negative number in the two’s complement system involves flipping the bits of the positive number and then adding 1." 
