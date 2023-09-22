@@ -11,6 +11,8 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 
 [[Week 3: Functions & Binary / Hex Number Systems]]
 
+[[Week 4: Decision Structures]] 
+
 ***
 
 Useful Links: 
