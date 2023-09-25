@@ -35,9 +35,20 @@ Python OSINT and Good Information:
 https://www.w3schools.com/python/
 
 ***
+9/25/23
 
-9/7/23
+Data Type: 
+* Category of data
+* Held in data structure and utilized when pulled from memory
+* Integer, Float, String, Boolean, etc
 
-Continued taking notes in the "introduction.py" code file. See code page for notes
+Data Structure:
+* Defines how data is stored, retrieved, and utilized when it is pulled from memory. 
+* Examples: Variables, Lists
 
-***
+Lists: 
+* x = [] is an empty list
+* x = ['a', 'b', 3, True] is a mixed data type list. 'a' is index 1. 
+* Positioning = index
+
+See lists.py for more notes and applications. 
