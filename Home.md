@@ -1,15 +1,15 @@
 Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes from Champlain College's CSI-160 class. Some material may be copied from my notes, textbooks, online sources, and Champlain College's materials. 
 ***
 
-[[Class Notes CSI-160 FL23]]
+## [[Class Notes CSI-160 FL23]]
 
 ***
 
-[[Week 1: Problem Solving and Algorithmic Thinking]]
+## [[Week 1: Problem Solving and Algorithmic Thinking]]
 
 ***
 
-[[Week 2: Introduction to Python]]
+## [[Week 2: Introduction to Python]]
 
 Code for Week 2: 
 * [Class Notes: introduction.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/introduction.py)
@@ -17,7 +17,7 @@ Code for Week 2:
 
 ***
 
-[[Week 3: Functions & Binary / Hex Number Systems]]
+## [[Week 3: Functions & Binary / Hex Number Systems]]
 
 Code for Week 3:
 * [Class Notes: Functions.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/Functions.py)
@@ -28,7 +28,7 @@ Code for Week 3:
 
 *** 
 
-[[Week 4: Decision Structures]] 
+## [[Week 4: Decision Structures]] 
 
 Code for Week 4:
 * [Class Notes: conditionals.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/conditionals.py)
@@ -41,7 +41,7 @@ Code for Week 4:
 
 ***
 
-[[Week 5: Lists]]
+## [[Week 5: Lists]]
 
 Code for Week 5:
 * [Class Notes: lists.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lists.py)
