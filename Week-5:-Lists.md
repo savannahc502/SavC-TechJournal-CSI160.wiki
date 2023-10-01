@@ -43,6 +43,47 @@ spam = ['cat', 'bat', 'rat', 'elephant']
 ## Methods
 
 "A method is the same thing as a function, except it is “called on” a value. For example, if a list value were stored in spam, you would call the index() list method (which I’ll explain next) on that list like so: spam.index('hello'). The method part comes after the value, separated by a period."
+- https://www.youtube.com/watch?v=Z9IxxW7428A
+
+Methods are specific to a given data type, so append() and insert() only work on lists (not integers, floats, etc). 
+
+### index() Method
+* When called on a variable, the `index() method` can find the index of a specified value. 
+  - spam = ['hello', 'hi] > spam.index('hello) will return 0 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/b9a08e4a-1610-4da8-8482-6eaac1542e07)
+
+* When there are duplicates of the value in the list, the index of its first appearance is returned and not the other values. 
+
+### append() and insert() Method
+* `append()` and `insert()` methods are used to add new values to an already existing list. 
+  - append() adds the value to the end of the list > spam.append('moose)
+  - insert() can add the value to a given index > spam.insert(1, 'moose')
+
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/e3eeacfa-f721-4737-b0a1-8febc7001a3a)
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/d4f71a5f-82fb-4899-bc63-3e8fcec3b78b)
+
+### remove() Method
+* removes a given value from the list > if it appears multiple times, only the first appearing value will be deleted. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/f325f9c8-16ca-4448-b47e-cfac62ab8c60)
+* del statement is good when you know the index of the value you want to remove, and remove() method is good when you know the value you want gone. 
+
+### sort() Method
+
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/4b210f5d-7af8-465d-9f45-46a680039ade)
+* Lists of number values or strings can be sorted using the `sort()` method
+
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/f5ecea62-1885-4ea5-96d3-52e5864600a7)
+* You can also sort reversly using the `__.sort(reverse=True)` method. 
+
+Remember: 
+* Cannot assign a sorted list to a variable (spam = spam.sort(). does not work)
+* While you can create lists with number and string values, you cannot sort them. 
+* Capital words are given precedent over lowercase (B would be sorted before a) 
+  - If you need to sort the values in regular alphabetical order, pass `str.lower` for the `key` keyword argument in the `sort()` method call.
+
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/180eefc2-ba61-4f20-b0fe-c28822b51688)
 
 ## Example Program - Magic 8 Ball
 
