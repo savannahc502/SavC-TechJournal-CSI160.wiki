@@ -13,6 +13,8 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 
 [[Week 4: Decision Structures]] 
 
+[[Week 5: Lists]]
+
 ***
 
 Useful Links: 
