@@ -3,11 +3,9 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 
 ## [[Class Notes CSI-160 FL23]]
 
-***
 
 ## [[Week 1: Problem Solving and Algorithmic Thinking]]
 
-***
 
 ## [[Week 2: Introduction to Python]]
 
@@ -15,7 +13,7 @@ Code for Week 2:
 * [Class Notes: introduction.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/introduction.py)
 * [Week 2 Lab: conversation with a computer.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/conversation%20with%20a%20computer.py) 
 
-***
+
 
 ## [[Week 3: Functions & Binary / Hex Number Systems]]
 
@@ -26,7 +24,7 @@ Code for Week 3:
 * [Class Notes: return_value.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/return_value.py)
 * [Week 3 Lab: functions_lab3.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/functions_lab3.py)
 
-*** 
+
 
 ## [[Week 4: Decision Structures]] 
 
@@ -39,7 +37,7 @@ Code for Week 4:
 * [Week 4 Lab Part 5: lab4votingtest.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab4votingtest.py)
 * [Class_Exercise1.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/Class_Exercise1.py)
 
-***
+
 
 ## [[Week 5: Lists]]
 
