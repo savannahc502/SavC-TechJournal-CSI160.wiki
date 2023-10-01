@@ -87,9 +87,58 @@ Remember:
 
 ## Example Program - Magic 8 Ball
 
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/d099186a-503d-48b4-b207-25c065fc39b9)
+* Lists can be used instead of elif statements to create the Magic 8 Ball Program
+
 ## List-like Types: Strings and Tuples
 
-## References and Summary
+### Mutable and Immutable Data Types
+* While lists and strings both use strings, lists can have values changed, added, or removed -- the same is not true for strings. 
+
+In order to mutate a string, you would have to do the following: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/52c78106-f455-4569-ad2f-93b6b5cb4727)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/ac98fd57-6642-4de6-8000-4e40a9424a62)
+* You can either overwrite the list or you can completely modify it with statements and modifiers. 
+
+### The Tuple Data Type
+* `tuple` data type is like the list except is uses parentheses instead of square brackets and is immutable (cannot be changed). 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/0b4f659b-b8c8-4747-9f2d-07f3a92f4e7f)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/6a4f665f-6608-40d7-9231-ccbf06ac3491)
+* A trailing comma indicates that the value is a tuple and not a regular string. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/c2c9b988-9584-4ef0-a7b6-2077fdfade41)
+* You can convert lists and tuples to each other. 
+
+## References
+
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/60ceff65-2c04-4e28-b831-310da597cf79)
+* These are normal variables and values. Cheese and spam hold different values. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/f6f46e8e-e56c-4713-8727-0b3039e9706b)
+* Lists, when assigned to a variable, are actually being assigned as a reference. So, cheese and spam reference the same list > so when cheese is modified, so is spam. 
+
+`Variables will contain references to list values rather than list values themselves. But for strings and integer values, variables simply contain the string or integer value`
+
+### Passing References
+
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/70608937-e606-4463-85f2-dbacd3566d21)
+
+### The copy Module’s copy() and deepcopy() Functions
+
+Python provides a module named copy that provides both the `copy()` and `deepcopy()` functions. The first of these, `copy.copy()`, can be used to make a duplicate copy of a mutable value like a list or dictionary, not just a copy of a reference. 
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/723f131f-6951-41aa-a63c-67dfb641e576)
+
+## Summary (Copied)
+
+"Lists are useful data types since they allow you to write code that works on a modifiable number of values in a single variable. Later in this book, you will see programs using lists to do things that would be difficult or impossible to do without them.
+
+Lists are mutable, meaning that their contents can change. Tuples and strings, although list-like in some respects, are immutable and cannot be changed. A variable that contains a tuple or string value can be overwritten with a new tuple or string value, but this is not the same thing as modifying the existing value in place—like, say, the append() or remove() methods do on lists.
+
+Variables do not store list values directly; they store references to lists. This is an important distinction when copying variables or passing lists as arguments in function calls. Because the value that is being copied is the list reference, be aware that any changes you make to the list might impact another variable in your program. You can use copy() or deepcopy() if you want to make changes to a list in one variable without modifying the original list." - Canvas, Frank C. 
 
 ## Additional Videos:
 * Strings: https://youtu.be/W8KRzm-HUcc
