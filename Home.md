@@ -51,6 +51,11 @@ Code for Week 5:
 * [Class Notes: lab5_classhelp.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab5_classhelp.py)
 * [Week 5 Lab: lab5_listprograms.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab5_listprograms.py)
 
+
+## [[Weel 6: Iterative Control Structures]]
+
+Code for Week 6: 
+
 ***
 
 Useful Links: 
