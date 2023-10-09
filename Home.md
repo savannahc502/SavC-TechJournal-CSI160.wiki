@@ -47,6 +47,9 @@ Code for Week 4:
 Code for Week 5:
 * [Class Notes: lists.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lists.py)
 * [Class Notes: loops.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/loops.py)
+* [Class Notes: more_list_methods.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/more_list_methods.py)
+* [Class Notes: lab5_classhelp.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab5_classhelp.py)
+* [Week 5 Lab: lab5_listprograms.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab5_listprograms.py)
 
 ***
 
