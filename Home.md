@@ -55,3 +55,5 @@ Code for Week 5:
 
 Useful Links: 
 * https://progate.com/python/study/1/1#/2
+* https://www.geeksforgeeks.org/
+* https://www.w3schools.com/python/
