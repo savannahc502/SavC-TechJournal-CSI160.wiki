@@ -252,6 +252,19 @@ Below is a table of the Augmented Assignment Operators vs. Statements:
 
 [Built in Functions+Standard Library vs. Modules YouTube Video](https://www.youtube.com/watch?v=xJLj6fWfw6k)
 
+Built-in Functions vs. Modules
+* Built-in Functions: the basic set of functions that all Python programs include, like print(), input(), and len() functions. 
+* Standard Library: the set of modules that Python comes installed with. Each module has functions that are associated with it and use a period notation (the random function would be random.___).
+  - Before using module functions, you have to use the `import` statement. 
+  - Common modules include `random` and `math`
+
+Here's an example of the `random` module:
+```
+import random
+for i in range(5):
+    print(random.randint(1, 10))
+```
+> The random.randint() function call evaluates to a random integer value between the two integers that you pass it. Since randint() is in the random module, you must first type random. in front of the function name to tell Python to look for this function inside the random module.
 
 ## (Optional) List Comprehensions 
 * Skipping for now on the advice of the professor since this is my first time learning Python. 
