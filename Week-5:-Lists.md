@@ -25,6 +25,8 @@ spam = ['cat', 'bat', 'rat', 'elephant']
   - spam[2] is a list with an index (one integer).
   - `spam[1:4]` is a list with a slice (two integers).
 
+Note 10/11/23: You can also use negative slices, as demonstrated in the third function of [Week 5 Lab: lab5_listprograms.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab5_listprograms.py).
+
 ### Length Function: 
 * `len()` prints the number of values in the given list
 * len(spam) for the example above would print 4. 
