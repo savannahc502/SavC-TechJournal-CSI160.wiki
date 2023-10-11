@@ -13,7 +13,20 @@ Introduction to Functions Video (Watch up to 10:30): https://www.youtube.com/wat
 
 An example below from Canvas: 
 
-![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/261de824-1979-4600-bdf3-39a06805678f)
+```
+def celsius_to_fahrenheit(temperature_in_celcius):
+  """This function converts a number from Celcius to Fahrenheit
+  
+  Arguments:
+        temperature_in_celcius (float): The temperature to convert
+
+  Returns:
+        float: The temperature in Fahrenheit
+
+  Assumptions:
+        Assumes that temperature_in_celcius is a float
+  """
+```
 
 **Math Module**
 * Python Documentation: https://docs.python.org/3/library/math.html
