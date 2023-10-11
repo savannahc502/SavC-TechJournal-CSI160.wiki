@@ -14,8 +14,20 @@ True and False are capitalized and do not require quotes.
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/7c9046a9-af64-4f6e-835f-77db8f1ff064)
 
-![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/cdd60c07-246c-40ab-b0f9-1177a0a704dc) ![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/2dadb6a6-7011-41c5-8821-6ab897b3985f)
-* A string number and a regular integer when compared will be evaluated as false. 
+```
+>>> 42 == 42
+True
+>>> 42 == 99
+False
+>>> 2 != 3
+True
+>>> 2 != 2
+False
+>>> 
+```
+
+
+> A string number and a regular integer when compared will be evaluated as false. 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/66d99be4-d8fe-4da4-a90f-cb4aafa92455)
 
@@ -41,7 +53,7 @@ You can nest not operators to create double negatives
 ![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/c3667b1a-122d-4c89-b29f-f73c7ca3acc0)
 * "The Boolean operators have an order of operations just like the math operators do. After any math and comparison operators are evaluated, Python evaluates the not operators first, then the and operators, and then the or operators."
 
-### Flow Control Part One
+### Flow Control Part Two
 
 **Elements of Flow Control**
 * Start with a condition that is followed by the clause. These are found in the conditions and blocks of code. 
@@ -55,8 +67,16 @@ You can nest not operators to create double negatives
 2. Blocks can contain other blocks
 3. Blocks end when the indentation decreases to zero or to a containing block's indentation. 
 
-![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/2f21518e-4e78-4b25-8981-ba296c11dc78)
-* @hsanokklis
+```
+name = 'Mary'
+password = 'swordfish'
+if name == 'Mary':
+    print('Hello Mary')
+    if password == 'swordfish':
+        print('Access granted.')
+    else:
+        print('Wrong password.')
+```
 
 **if statements**
 * “If this condition is true, execute the code in the clause.”
@@ -67,7 +87,10 @@ if statements contain:
 * a colon
 * starting on the next line, an indented block that is the if clause
 
-![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/87b1a7cf-4e84-4844-90a5-42e99ecd5329)
+```
+if name == 'Alice':
+    print('Hi, Alice.')
+```
 
 **else statements**
 * “If this condition is true, execute this code. Or else, execute that code.”
@@ -78,7 +101,13 @@ else statements contain:
 * a colon
 * indented else clause
 
-![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/faf758b5-3666-4cca-973c-6e8d50b11cad)
+```
+name = 'Bob'
+if name == 'Alice':
+    print('Hi, Alice.')
+else:
+    print('Hello, stranger.')
+```
 
 **elif statements**
 * stands for else if
@@ -90,4 +119,24 @@ elif statements contain:
 * colon
 * indented elif clause
 
-![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/d8d9965a-06e5-4a96-a733-1ddb3fc93626)
+```
+name = 'Bob'
+age = 5
+if name == 'Alice':
+    print('Hi, Alice.')
+elif age < 12:
+    print('You are not Alice, kiddo.')
+```
+
+```
+name = 'Dracula'
+age = 4000
+if name == 'Alice':
+    print('Hi, Alice.')
+elif age < 12:
+    print('You are not Alice, kiddo.')
+elif age > 2000:
+    print('Unlike you, Alice is not an undead, immortal vampire.')
+elif age > 100:
+    print('You are not Alice, grannie.')
+```
