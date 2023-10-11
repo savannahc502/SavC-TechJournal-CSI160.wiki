@@ -32,13 +32,40 @@ The meaning of an operator will change based on what data type of values are nex
 * `Concatenation` is when two strings are joined, which can be done with the + operator or with commas. 
 * You cannot use a + on different data types, which is when the comma is useful. 
 
-![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/42c84eca-4620-43d1-b000-738927fb7343)
-![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/9ed6888b-0116-4d61-8473-7faf2b1da101)
+```
+>>> 'Alice' + 'Bob'
+'AliceBob'
+```
+
+```
+>>> 'Alice' + 42
+Traceback (most recent call last):
+  File "<pyshell#26>", line 1, in <module>
+    'Alice' + 42
+TypeError: Can't convert 'int' object to str implicitly
+```
 
 * A `string replication` is when you use the * operator to multiply a string value
+
+```
+>>> 'Alice' * 5
+'AliceAliceAliceAliceAlice'
+```
+
 * This will not work on two strings or with integers. 
 
-![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/4e8a10ec-d6a1-4944-9fd9-b905ae939a4a)
+```
+>>> 'Alice' * 'Bob'
+Traceback (most recent call last):
+  File "<pyshell#32>", line 1, in <module>
+    'Alice' * 'Bob'
+TypeError: can't multiply sequence by non-int of type 'str'
+>>> 'Alice' * 5.0
+Traceback (most recent call last):
+  File "<pyshell#33>", line 1, in <module>
+    'Alice' * 5.0
+TypeError: can't multiply sequence by non-int of type 'float'
+```
 
 _**Storing Values in Variables**_
 
