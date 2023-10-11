@@ -9,12 +9,32 @@ Information on this page may be paraphrased or copied from Champlain College mat
 * [While Loops YouTube Video]( https://www.youtube.com/watch?v=885qKiiKisI)
 * `while` loops make a block of code execute over and over again as long as the `while` statement condition is True
 
-![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/ccd75830-7e65-49d0-a5bf-af2ffb0a2c4c) 
+```
+spam = 0
+if spam < 5:
+    print('Hello, world.')
+    spam = spam + 1
+```
 > This will print "Hello, world." five times. Once the spam value is five, the condition is no longer met, and therefore the `while` loop ends. 
   - Similar to print, except the while will loop back to the original condition statement and re-evaluate it. 
   - In the `while` loop, the condition is always checked at the start of each iteration (that is, each time the loop is executed). If the condition is True, then the clause is executed, and afterward, the condition is checked again. The first time the condition is found to be False, the `while` clause is skipped.
 
-![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/57929a3e-d29f-4fa3-bc11-9661f7fd12cc) ![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/40fbe750-9215-4f7a-a30f-6dbfa7d99ff2)
+```
+name = ''                           # (1)
+while name != 'your name':          # (2)
+    print('Please type your name.')
+    name = input()                  # (3)
+print('Thank you!')                 # (4)
+```
+```
+Please type your name.
+ savannah
+Please type your name.
+ savannah
+Please type your name.
+ your name
+Thank you
+```
 > You can use while loops for data validation
 
 ### break Statements
