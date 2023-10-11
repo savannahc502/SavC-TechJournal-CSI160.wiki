@@ -128,8 +128,129 @@ print('The cat names are:')
 for name in catNames:
     print('  ' + name)
 ```
+> When this program runs, the output will look like something below: 
+```
+Enter the name of cat 1 (Or enter nothing to stop.):
+Zophie
+Enter the name of cat 2 (Or enter nothing to stop.):
+Pooka
+Enter the name of cat 3 (Or enter nothing to stop.):
+Simon
+Enter the name of cat 4 (Or enter nothing to stop.):
+Lady Macbeth
+Enter the name of cat 5 (Or enter nothing to stop.):
+Fat-tail
+Enter the name of cat 6 (Or enter nothing to stop.):
+Miss Cleo
+Enter the name of cat 7 (Or enter nothing to stop.):
+
+The cat names are:
+  Zophie
+  Pooka
+  Simon
+  Lady Macbeth
+  Fat-tail
+  Miss Cleo
+```
+> The benefit of using a list is that your data is now in a structure, so your program is much more flexible in processing the data than it would be with several repetitive variables.
+
+
+### Using for Loops with Lists
+
+[For Loops with Lists YouTube Video](https://www.youtube.com/watch?v=umTnflPbYww)
+
+The two programs below will have the same output of prints integers 0-3: 
+```
+for i in [0, 1, 2, 3]:
+    print(i
+
+---
+
+for i in range(4):
+    print(i)
+```
+
+A common Python technique is to use range(len(someList)) with a for loop to iterate over the indexes of a list. For example, consider the following in the interactive shell:
+```
+Interactive Python Console
+>>> supplies = ['pens', 'staplers', 'flame-throwers', 'binders']
+>>> for i in range(len(supplies)):
+...   print('Index ' + str(i) + ' in supplies is: ' + supplies[i])
+...   
+Index 0 in supplies is: pens
+Index 1 in supplies is: staplers
+Index 2 in supplies is: flame-throwers
+Index 3 in supplies is: binders
+>>> 
+```
+
+### The in and not in Operators
+
+You can determine whether a value is or isn’t in a list with the `in` and `not in` operators. Like other operators, `in` and `not in` are used in expressions and connect two values: a value to look for in a list and the list where it may be found. These expressions will evaluate to a Boolean value.
+```
+myPets = ['Zophie', 'Pooka', 'Fat-tail']
+print('Enter a pet name:')
+name = input()
+if name not in myPets:
+    print('I do not have a pet named ' + name)
+else:
+    print(name + ' is my pet.')
+```
+
+### The Multiple Assignment Trick
+
+The multiple assignment trick is a shortcut that lets you assign multiple variables with the values in a list in one line of code:
+```
+>>> cat = ['fat', 'orange', 'loud']
+>>> size = cat[0]
+>>> color = cat[1]
+>>> disposition = cat[2]
+```
+> Instead of typing this, you could write this:  
+```
+>>> cat = ['fat', 'orange', 'loud']
+>>> size, color, disposition = cat
+```
+
+The multiple assignment trick can also be used to swap the values in two variables:
+```
+>>> a, b = 'Alice', 'Bob'
+>>> a, b = b, a
+>>> print(a)
+'Bob'
+>>> print(b)
+'Alice
+```
+
+### Augmented Assignment Operators
+
+```
+>>> spam = 42
+>>> spam = spam + 1
+>>> spam
+43
+```
+> Instead of writing this, you can use an augmented operator such as += to do the same thing:
+```
+>>> spam = 42
+>>> spam += 1
+>>> spam
+43
+```
+
+Below is a table of the Augmented Assignment Operators vs. Statements: 
+| Augmented Assignment Statement | Equivalent Assignment Statement | 
+| ------------------------------ | ------------------------------- | 
+| spam += 1 | spam = spam + 1 | 
+| spam -= 1 | spam = spam - 1 |
+| spam *= 1 | spam = spam * 1 | 
+| spam /= 1 | spam = spam / 1 | 
+| spam %= 1 | spam = spam % 1 | 
+> Can be used for string and list concatenation 
 
 ## Importing Modules
+
+[Built in Functions+Standard Library vs. Modules YouTube Video](https://www.youtube.com/watch?v=xJLj6fWfw6k)
 
 
 ## (Optional) List Comprehensions 
