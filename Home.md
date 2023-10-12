@@ -56,6 +56,11 @@ Code for Week 6:
 * [Class Notes: loops.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/loops.py)
 * [Class Notes: more_list_methods.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/more_list_methods.py)
 
+## Week 7: Reviewing
+* [Class Notes and Self Exercise: lists_review.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/review_lists.py)
+
+## [[Week 8/9: Midterm and Two Dimensional Lists]]
+
 ***
 
 Useful Links: 
