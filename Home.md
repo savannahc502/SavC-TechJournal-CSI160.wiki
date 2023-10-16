@@ -59,12 +59,11 @@ Code for Week 6:
 ## Week 7: Reviewing
 * [Class Notes and Self Exercise: lists_review.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/review_lists.py)
   - Use case of enumerate function
-* Week 6 Lab Codes: Loops
-  * [Week 6 Lab: Loops - lab6_areacodes.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab6_areacodes.py)
-  * [Week 6 Lab: Loops - lab6_evennumbers.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab6_evennumbers.py)
-  * [Week 6 Lab: Loops - lab6_guessinggame.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab6_guessinggame.py)
-  * [Week 6 Lab: Loops - lab6_backpack.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab6_backpack.py)
-  * [Week 6 Lab: Loops - lab6_commacode.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab6_commacode.py)
+* [Week 6 Lab: Loops - lab6_areacodes.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab6_areacodes.py)
+* [Week 6 Lab: Loops - lab6_evennumbers.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab6_evennumbers.py)
+* [Week 6 Lab: Loops - lab6_guessinggame.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab6_guessinggame.py)
+* [Week 6 Lab: Loops - lab6_backpack.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab6_backpack.py)
+* [Week 6 Lab: Loops - lab6_commacode.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab6_commacode.py)
 
 ## [[Week 8/9: Midterm and Two Dimensional Lists]]
 * [Week 8 Class Notes: review_lists_class_solutions.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/review_lists_class_solutions.py)
