@@ -68,6 +68,7 @@ Code for Week 6:
 
 ## [[Week 8/9: Midterm and Two Dimensional Lists]]
 * [Week 8 Class Notes: review_lists_class_solutions.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/review_lists_class_solutions.py)
+* [Week 8 Class Notes: nested_lists.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/nested_lists.py)
 
 ***
 
