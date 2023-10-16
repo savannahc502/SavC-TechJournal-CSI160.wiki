@@ -67,6 +67,7 @@ Code for Week 6:
   * [Week 6 Lab: Loops - lab6_commacode.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab6_commacode.py)
 
 ## [[Week 8/9: Midterm and Two Dimensional Lists]]
+* [Week 8 Class Notes: review_lists_class_solutions.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/review_lists_class_solutions.py)
 
 ***
 
