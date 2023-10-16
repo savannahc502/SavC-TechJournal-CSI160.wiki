@@ -64,6 +64,7 @@ Code for Week 6:
   * [Week 6 Lab: Loops - lab6_evennumbers.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab6_evennumbers.py)
   * [Week 6 Lab: Loops - lab6_guessinggame.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab6_guessinggame.py)
   * [Week 6 Lab: Loops - lab6_backpack.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab6_backpack.py)
+  * [Week 6 Lab: Loops - lab6_commacode.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab6_commacode.py)
 
 ## [[Week 8/9: Midterm and Two Dimensional Lists]]
 
