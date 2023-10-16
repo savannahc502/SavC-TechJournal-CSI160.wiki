@@ -60,7 +60,7 @@ Code for Week 6:
 * [Class Notes and Self Exercise: lists_review.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/review_lists.py)
   - Use case of enumerate function
 * Week 6 Lab Codes: Loops
-  * [Week 6 Lab: Loops - lab_6_areacodes.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab6_areacodes.py)
+  * [Week 6 Lab: Loops - lab6_areacodes.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab6_areacodes.py)
   * [Week 6 Lab: Loops - lab6_evennumbers.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab6_evennumbers.py)
   * 
 
