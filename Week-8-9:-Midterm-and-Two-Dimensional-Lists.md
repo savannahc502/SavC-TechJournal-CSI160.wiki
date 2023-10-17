@@ -28,11 +28,87 @@ What is the difference between a constant and variable in Python?: There is no t
 ## Formatting Strings
 
 [YouTube Video: F-Strings](https://www.youtube.com/watch?v=nghuHvKLhJA)
-`F-Strings is a string formatting technique introduced in Python 3.6.  They are a much cleaner way of formatting your strings to print them to the screen.  Unless you need backward compatibility with a previous version of Python, you should utilize F-Strings.  They are the preferred way of formatting strings in this class.`
+
+```
+"F-Strings is a string formatting technique introduced in Python 3.6.  
+They are a much cleaner way of formatting your strings to print them to the screen.  
+Unless you need backward compatibility with a previous version of Python, 
+you should utilize F-Strings. They are the preferred way of formatting strings in this class."
+```
 > F-Strings = Formatted Strings Literals are "string literals that have an f at the beginning and curly braces containing expressions that will be replaced with their values." [Reference](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwih_Y2xg_6BAxU4rokEHQYfAOgQFnoECA4QAw&url=https%3A%2F%2Frealpython.com%2Fpython-f-strings%2F&usg=AOvVaw1HVdME9Y1hJC_Fr9cbUyGT&opi=89978449)
 
+### Formatting Method: 
 
+```
+first_name = 'Corey'
+last_name = 'Schafer'
+
+sentence = 'My name is {} {}'.format(frist_name, last_name) 
+print(sentence)
+# Prints out using the placeholders and the parameters of the format
+```
+> This works but isn't efficient -- that's where `f-strings` come in
+
+#### The Upper Method
+```
+hello = "Hello World"
+print(hello.upper())
+```
+
+### F-Strings 
+```
+first_name = 'Corey'
+last_name = 'Schafer'
+
+sentence = f'My name is {first_name.upper()} {last_name.upper())' 
+print(sentence)
+# This is much more intuitive and readable. 
+```
+> You can run functions and methods in the f-string, like `.upper()` in this case
+
+```
+person = {'name': 'Jenn', 'age: 23}
+
+# sentence = 'My name is {} and I am {} years old'.format(person['name'], person['age'])
+# print(sentence)
+
+sentence = f"My name is {person['name']} and I am {person['age']} years old."
+print(sentence)
+```
+> You can use double quotes as well when formatting f-strings
+
+```
+calculation = f'4 times 11 is equal to {4 * 11}'
+print(calculation)
+```
+> You can use f-strings for math as well
+
+```
+for n in range(1, 11):
+    sentence = f'The value is {n:02}' # Padded by zero for two total digits
+    print(sentence)
+```
+> This is called `zero padding`: each integer printed will have enough zeros in front of it to make it 2 digits long. 
+
+```
+pi = 3.13159265
+
+sentence = f'Pi is equal to {pi:.4f}' 
+print(sentence)
+```
+> `Precision rounding for floating points`: the .4f says that for the floating element of a number, round it to four digits. 
+
+```
+from datetime import datetime
+
+birthday = datetime(1990, 1, 1)
+
+sentence = f'Jenn has a birthday on {birthday:%B %d, %Y}' 
+print(sentence)
+```
+> Look up codes for the datetime import since there are many options -- online documentation is your best friend 
 
 ## Importing 
+[YouTube Video: Importing Modules](https://youtu.be/CqvZ3vGoGs0)
 
 ## Functions
