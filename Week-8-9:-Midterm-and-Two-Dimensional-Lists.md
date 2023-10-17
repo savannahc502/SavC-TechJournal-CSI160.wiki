@@ -39,6 +39,7 @@ you should utilize F-Strings. They are the preferred way of formatting strings i
 
 ### Formatting Method: 
 
+Normal Formatting: 
 ```
 first_name = 'Corey'
 last_name = 'Schafer'
@@ -66,6 +67,7 @@ print(sentence)
 ```
 > You can run functions and methods in the f-string, like `.upper()` in this case
 
+Double Quotes: 
 ```
 person = {'name': 'Jenn', 'age: 23}
 
@@ -77,12 +79,14 @@ print(sentence)
 ```
 > You can use double quotes as well when formatting f-strings
 
+Calculations: 
 ```
 calculation = f'4 times 11 is equal to {4 * 11}'
 print(calculation)
 ```
 > You can use f-strings for math as well
 
+Colon Formatiing: Zero Padding 
 ```
 for n in range(1, 11):
     sentence = f'The value is {n:02}' # Padded by zero for two total digits
@@ -90,6 +94,7 @@ for n in range(1, 11):
 ```
 > This is called `zero padding`: each integer printed will have enough zeros in front of it to make it 2 digits long. 
 
+Colon Formatting: Floating Points
 ```
 pi = 3.13159265
 
@@ -98,6 +103,7 @@ print(sentence)
 ```
 > `Precision rounding for floating points`: the .4f says that for the floating element of a number, round it to four digits. 
 
+Colon Formatting: datetime import
 ```
 from datetime import datetime
 
