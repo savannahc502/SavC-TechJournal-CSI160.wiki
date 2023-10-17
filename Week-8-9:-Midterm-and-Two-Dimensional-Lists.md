@@ -116,6 +116,9 @@ print(sentence)
 
 ## Importing 
 [YouTube Video: Importing Modules](https://youtu.be/CqvZ3vGoGs0)
+* Skipping over notes for modifying the python path environment variable since it's not very elegant and may be out of the scope of this class. 
+
+
 
 ## Functions
 
