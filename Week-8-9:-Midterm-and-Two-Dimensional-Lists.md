@@ -18,7 +18,8 @@ for row in number_grid:
         print(col)
 ```
 
-## Connect Four Orientation
+Readings on Definitions of 2D Lists:
+* https://www.geeksforgeeks.org/python-using-2d-arrays-lists-the-right-way/ 
 
 # Feedback Readings Week 8/9: F-Strings, Imports, Functions In Depth
 
