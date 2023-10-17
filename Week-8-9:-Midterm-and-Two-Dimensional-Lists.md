@@ -118,3 +118,19 @@ print(sentence)
 [YouTube Video: Importing Modules](https://youtu.be/CqvZ3vGoGs0)
 
 ## Functions
+
+## Code Snippets from Feedback
+
+```
+# 1
+hello = "Hello World"
+print(hello.upper())
+
+# 2
+greeting = 'Hello'
+name = 'Tom'
+print(f"{greeting}, {name}. What's happening?")
+
+# 3
+print('happy', 'go', 'lucky', sep='/')
+```
