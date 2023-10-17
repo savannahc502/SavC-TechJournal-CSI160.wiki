@@ -27,6 +27,12 @@ What is the difference between a constant and variable in Python?: There is no t
 
 ## Formatting Strings
 
+[YouTube Video: F-Strings](https://www.youtube.com/watch?v=nghuHvKLhJA)
+`F-Strings is a string formatting technique introduced in Python 3.6.  They are a much cleaner way of formatting your strings to print them to the screen.  Unless you need backward compatibility with a previous version of Python, you should utilize F-Strings.  They are the preferred way of formatting strings in this class.`
+> F-Strings = Formatted Strings Literals are "string literals that have an f at the beginning and curly braces containing expressions that will be replaced with their values." [Reference](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwih_Y2xg_6BAxU4rokEHQYfAOgQFnoECA4QAw&url=https%3A%2F%2Frealpython.com%2Fpython-f-strings%2F&usg=AOvVaw1HVdME9Y1hJC_Fr9cbUyGT&opi=89978449)
+
+
+
 ## Importing 
 
 ## Functions
