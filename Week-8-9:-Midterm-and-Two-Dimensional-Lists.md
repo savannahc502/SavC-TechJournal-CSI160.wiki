@@ -18,8 +18,7 @@ for row in number_grid:
         print(col)
 ```
 
-Readings on Definitions of 2D Lists:
-* https://www.geeksforgeeks.org/python-using-2d-arrays-lists-the-right-way/ 
+Readings on Definitions of 2D Lists: https://www.geeksforgeeks.org/python-using-2d-arrays-lists-the-right-way/ 
 
 ### Naming Conventions for Constants
 What is the difference between a constant and variable in Python?: There is no technical difference, Python doesn't see them as different. By convention we name our constants using ALL_CAPS and our variables with lower_case
