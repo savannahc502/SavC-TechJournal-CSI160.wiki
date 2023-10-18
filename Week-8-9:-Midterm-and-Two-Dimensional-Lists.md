@@ -118,7 +118,96 @@ print(sentence)
 [YouTube Video: Importing Modules](https://youtu.be/CqvZ3vGoGs0)
 * Skipping over notes for modifying the python path environment variable since it's not very elegant and may be out of the scope of this class. 
 
+Imagine we have the following my_module.py file:
+```
+print('Imported my_module...')
 
+test = 'Test String'
+
+def find_index(to_search, target):
+    '''Find the index of a value in a sequence'''
+    for i, value in enumerate(to_search):
+        if value == target:
+           return i
+    return -1
+```
+* `You can call upon python files in the same directory in the same way you would call upon a python library`
+
+In a second file named test.py, under the same directory as my_module.py:
+```
+import my_module
+
+course = ['History', 'Math', 'Physics', 'CompSci']
+
+index = my_module.find_index(courses, 'Math')
+print(index)
+```
+* This will call upon the function of the first file in order to complete the required result
+* All steps of that imported code will be followed when called upon -- so the print statements will show up too!
+* Note that `import` must always be used
+
+You can modify the code to say:
+```
+import my_module as mm
+
+course = ['History', 'Math', 'Physics', 'CompSci']
+
+index = mm.find_index(courses, 'Math')
+print(index)
+```
+* `import __ as __` can be used to do shorthand for importing
+
+
+You can modify the code to say:
+```
+from my_module import find_index, test
+
+course = ['History', 'Math', 'Physics', 'CompSci']
+
+index = find_index(courses, 'Math')
+print(index)
+print(test)
+```
+* You can import individual functions from a given Python file -- but the other functions and print statements will not appear unless called upon using a comma. 
+* `from my_module import *` will import everything, but it's difficult to see what exactly was imported and therefore is bad for troubleshooting. 
+
+### Types of Modules from Python Library
+* sys
+  - print(sys.path) can be used to show the file path you're currently in
+
+Random Library Example:
+```
+import random
+course = ['History', 'Math', 'Physics', 'CompSci']
+random_course = random.choice(courses)
+print(random_course
+```
+
+Math Library Example:
+```
+import math
+course = ['History', 'Math', 'Physics', 'CompSci']
+rads = math.radians(90)
+print(rads)
+print(math.sin(rads))
+```
+
+Datatime & Calendar Library Example:
+```
+import datetime
+import calendar
+
+today = datetime.date.today()
+print(today)
+
+print(calendar.isleap(2017))
+```
+
+OS Library Example:
+```
+import os
+print(os.getcwd())
+```
 
 ## Functions
 
