@@ -245,6 +245,53 @@ You can add keyword arguments to the functions you write as well, but first you�
 
 [YouTube Video: Global vs. Local Scope Review](https://www.youtube.com/watch?v=M-CoVBK_bLE)
 
+Rules of Functions: 
+1. Code in the global scope cannot use any local variables
+2. Code in a local scope can access a global variable
+3. Code in one function's local scope cannot use variables in another local scope
+4. You can use the same name for variables if they are in different scopes
+
+```
+def spam():
+    eggs = 'Hello'
+    print(eggs)
+eggs = 42
+spam()
+print(eggs)
+```
+* The two eggs hold different values and therefore will return different values
+* If def spam() did not have a local eggs variable, then the print statement would call upon the global eggs variable. 
+
+### The global statement
+```
+def spam():
+    global eggs
+    eggs = 'Hello'
+    print(eggs)
+eggs = 42
+spam()
+print(eggs)
+```
+* You can add a global statement to make eggs local in a function now global 
+
+```
+def spam():
+➊  global eggs
+    eggs = 'spam' # this is the global
+
+  def bacon():
+➋  eggs = 'bacon' # this is a local
+  def ham():
+➌  print(eggs) # this is the global
+
+  eggs = 42 # this is the global
+  spam()
+  print(eggs)
+```
+* In the spam() function, eggs is the global eggs variable, because there’s a global statement for eggs at the beginning of the function ➊. In bacon(), eggs is a local variable, because there’s an assignment statement for it in that function ➋. In ham() ➌, eggs is the global variable, because there is no assignment statement or global statement for it in that function. If you run sameName3.py, the output will look like this: `spam`
+  * Overall Rule: `If you ever want to modify the value stored in a global variable from in a function, you must use a global statement on that variable.`
+
+
 ## Code Snippets from Feedback
 
 ```
