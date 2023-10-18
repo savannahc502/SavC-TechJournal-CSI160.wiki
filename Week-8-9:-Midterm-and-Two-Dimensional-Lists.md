@@ -209,7 +209,41 @@ import os
 print(os.getcwd())
 ```
 
-## Functions
+## Functions Review
+[YouTube Video: Functions Review](https://www.youtube.com/watch?v=WB4hJJkfhLU)
+* Functions are like mini-programs inside your program
+* The main point of functions is to get rid of duplicate code
+* The `def` statement defines a function
+* The input to functions are arguments. The output is the return value. 
+* The parameters are the variables in between the function's parentheses in the def statement
+* The return value is specified using the return statement
+* Every function has a return value. If your function doesn't have a return statement, the default return value is None (for example, print()) 
+  * Behind the scenes, Python adds return None to the end of any function definition with no return statement. This is similar to how a while or for loop implicitly ends with a continue statement. Also, if you use a return statement without a value (that is, just the return keyword by itself), then None is returned
+* Keyword arguments are usually for optional arguments. 
+  * The print function has keyword arguments `end` and `sep`
+
+### The end keyword
+```
+print('Hello', end='')
+print('World')
+
+# output = HelloWorld
+``` 
+
+### The sep keyword
+```
+>>> print('cats', 'dogs', 'mice')
+cats dogs mice
+```
+vs. 
+```
+>>>print('cats', 'dogs', 'mice', sep=',')
+cats,dogs,mice
+```
+
+You can add keyword arguments to the functions you write as well, but first you’ll have to learn about the list and dictionary data types in the next two chapters. For now, just know that some functions have optional keyword arguments that can be specified when the function is called.
+
+[YouTube Video: Global vs. Local Scope Review](https://www.youtube.com/watch?v=M-CoVBK_bLE)
 
 ## Code Snippets from Feedback
 
