@@ -70,7 +70,14 @@ Code for Week 4:
 
 ## [[Week 5: Lists]]
 * Lists vs. Tuples 
-* Negative Indexs, Sublists with Slices, Changing Values in a List with Indexes, Len() function, List Concatenation and Replication, del statements, index() Method, append() and insert() methods, remove() method, sort() method, Mutable vs. Immutable Data Types, References, Passing References, copy() and deepcopy() functions. 
+* Negative Indexs, Sublists with Slices
+* Changing Values in a List with Indexes
+* Len() function
+* List Concatenation and Replication
+* del statements, index() Method, append() and insert() methods, remove() method, sort() method
+* Mutable vs. Immutable Data Types
+* References, Passing References
+* copy() and deepcopy() functions. 
 
 Code for Week 5:
 * [Class Notes: lists.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lists.py)
