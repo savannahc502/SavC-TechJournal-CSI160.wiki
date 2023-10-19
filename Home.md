@@ -74,28 +74,53 @@ Code for Week 4:
 
 Code for Week 5:
 * [Class Notes: lists.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lists.py)
+  - Lists: empty lists, list concatenation, replacing indexes, removing indexes, deleting indexes, list sorting. 
 * [Class Notes: lab5_classhelp.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab5_classhelp.py)
+  - Pre-notes on domain name extractor 
 * [Week 5 Lab: lab5_listprograms.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab5_listprograms.py)
-
+  - For loop practice
+  - List Practice
+  - Find function using indexing (domain name extractor) 
+  - Modulous If Statements
 
 ## [[Weel 6: Iterative Control Structures]]
+* While Loops 
+* for Loops and the range() function 
+* Starting, Stopping, and Stepping Arguments to range() 
+* While Loops working with lists
+* For loops with lists
+* In and not in operators
+* Multiple Assignment Trick 
+* Augmented Assignment Operators (like +=) 
 
 Code for Week 6: 
 * [Class Notes: loops.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/loops.py)
+  - While and For Loops 
 * [Class Notes: more_list_methods.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/more_list_methods.py)
+  - Appends and Tuples 
 
 ## Week 7: Reviewing
 * [Class Notes and Self Exercise: lists_review.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/review_lists.py)
   - Use case of enumerate function
+  - Review of Lists
 * [Week 6 Lab: Loops - lab6_areacodes.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab6_areacodes.py)
+  - Appending area codes to a list by indexes 
 * [Week 6 Lab: Loops - lab6_evennumbers.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab6_evennumbers.py)
+  - Determine what is even numbers in a list using for loop 
 * [Week 6 Lab: Loops - lab6_guessinggame.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab6_guessinggame.py)
+  - While loop guessing game 
 * [Week 6 Lab: Loops - lab6_backpack.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab6_backpack.py)
+  - User input with nested if statements in a while loop 
 * [Week 6 Lab: Loops - lab6_commacode.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab6_commacode.py)
+  - Enumerate function and string concantination 
+  - While loop and if statements 
 
 ## [[Week 8/9: Midterm and Two Dimensional Lists]]
 * [Week 8 Class Notes: review_lists_class_solutions.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/review_lists_class_solutions.py)
+  - Review of lists 
+  - Lists with for loop and if statements 
 * [Week 8 Class Notes: nested_lists.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/nested_lists.py)
+  - Nested lists 
 
 ***
 
