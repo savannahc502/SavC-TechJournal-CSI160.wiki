@@ -11,38 +11,66 @@ Headers link to reading notes, and each header is followed by links to the codes
 
 
 ## [[Week 2: Introduction to Python]]
+* Python Basics -- values, math operators
+* String Concatenation and Replication 
+* Storing Values in Variables and Name Rules
 
 Code for Week 2: 
 * [Class Notes: introduction.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/introduction.py)
+  - Block Quotes
+  - Four Basic Data Types
+  - Basic Functions 
 * [Week 2 Lab: conversation with a computer.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/conversation%20with%20a%20computer.py) 
-
+  - Print and Input Statements
 
 
 ## [[Week 3: Functions & Binary / Hex Number Systems]]
+* How to Comment Functions
+* Math Module and Built-in Functions Documentation Links
+* Binary and Hex Conversion Explanations
 
 Code for Week 3:
 * [Class Notes: Functions.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/Functions.py)
+  - Basic introduction to functions
+  - Global and Local Variables
 * [Class Notes: binaryhexadeximalnumbers.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/binaryhexadeximalnumbers.py)
+  - Binary and Hexadecimal Basic Operations 
 * [Class Notes: math_stuff.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/math_stuff.py)
+  - Using the math module 
+  - Pi number 
+  - Hex and Bin Conversion
 * [Class Notes: return_value.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/return_value.py)
+  - Using "return" in a Function
 * [Week 3 Lab: functions_lab3.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/functions_lab3.py)
-
-
+  - Creating some of my own functions with simple return statements
+  - Mostly practice with user input being passed to parameters 
 
 ## [[Week 4: Decision Structures]] 
+* Comparison Operators
+* Binary Boolean Operators 
+* If, Else, and Elif Statements
 
 Code for Week 4:
 * [Class Notes: conditionals.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/conditionals.py)
+  - Working with if conditional statements with input and functions 
 * [Week 4 Lab Part 1: lab4gradepercent_letter.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab4gradepercent_letter.py)
+  - This program converts a grade percentage into a letter grade using if statements. 
 * [Week 4 Lab Part 2: lab4guessinggame.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab4guessinggame.py)
+  - Basic guessing game with if statement with one guess allowed. 
 * [Week 4 Lab Part 3: lab4hebrewcalendar.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab4hebrewcalendar.py)
+  - Computes if a given year is a leap year in the Hebrew Calendar
+  - Modulus Operator (%) 
 * [Week 4 Lab Part 4: lab4sums.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab4sums.py)
+  - This program asks for two numbers and determines if the sum is less than or greater than 100.
 * [Week 4 Lab Part 5: lab4votingtest.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab4votingtest.py)
+  - This program runs a simple if/then statement that determines if the user is of the legal voting age of 18+.
 * [Class_Exercise1.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/Class_Exercise1.py)
-
+  - This file can convert binary, hexadecimal, and base-10 integer inputs into each other.
 
 
 ## [[Week 5: Lists]]
+* Lists vs. Tuples 
+* Negative Indexs, Sublists with Slices, Changing Values in a List with Indexes, Len() function, List Concatenation and Replication, del statements, index() Method, append() and insert() methods, remove() method, sort() method, Mutable vs. Immutable Data Types, References, Passing References, copy() and deepcopy() functions. 
 
 Code for Week 5:
 * [Class Notes: lists.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lists.py)
