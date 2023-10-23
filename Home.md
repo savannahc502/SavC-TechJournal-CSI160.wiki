@@ -135,3 +135,4 @@ Useful Links:
 * https://progate.com/python/study/1/1#/2
 * https://www.geeksforgeeks.org/
 * https://www.w3schools.com/python/
+* importing replit > file > settings > + > search replit > install package
