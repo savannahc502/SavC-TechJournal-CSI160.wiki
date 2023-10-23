@@ -131,6 +131,7 @@ Code for Week 6:
 * [Week 9 Class Notes: strings.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/strings.py) 
   - Importing Modules like Replit
   - F_Strings and the Modulo Operator
+* [Week 9 Class Notes: reviewfunctions.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/reviewfunctions.py)
 
 ***
 
