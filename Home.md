@@ -128,6 +128,9 @@ Code for Week 6:
   - Lists with for loop and if statements 
 * [Week 8 Class Notes: nested_lists.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/nested_lists.py)
   - Nested lists 
+* [Week 9 Class Notes: strings.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/strings.py) 
+  - Importing Modules like Replit
+  - F_Strings and the Modulo Operator
 
 ***
 
