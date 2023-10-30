@@ -133,6 +133,10 @@ Code for Week 6:
   - F_Strings and the Modulo Operator
 * [Week 9 Class Notes: reviewfunctions.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/reviewfunctions.py)
 
+## [[Week 10: Dictionaries, ASCII, Caesar Cipher]]
+
+*[Week 10 Class Notes: dictionaries.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/dictionaries.py) 
+
 ***
 
 Useful Links: 
