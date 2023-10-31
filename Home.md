@@ -135,7 +135,7 @@ Code for Week 6:
 
 ## [[Week 10: Dictionaries, ASCII, Caesar Cipher]]
 
-*[Week 10 Class Notes: dictionaries.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/dictionaries.py) 
+* [Week 10 Class Notes: dictionaries.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/dictionaries.py) 
 
 ***
 
