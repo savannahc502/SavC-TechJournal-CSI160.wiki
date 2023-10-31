@@ -321,3 +321,23 @@ Inventory:
 
 Total number of items: 48
 ```
+
+***
+# Dictionaries Video
+Video Link: https://www.youtube.com/watch?v=daefaLgNkw0
+
+***
+# Scope Video
+Video Link: https://www.youtube.com/watch?v=QVdf0LgmICw
+
+***
+# Caesar Cypher: Strings
+
+***
+# Caesar Cypher: Pig Latin Example
+
+***
+# Caesar Cypher: Intro to ASCII
+
+***
+# Python and Caesar Cypher 
