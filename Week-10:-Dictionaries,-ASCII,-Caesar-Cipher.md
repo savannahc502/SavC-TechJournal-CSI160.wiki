@@ -186,13 +186,82 @@ pprint.pprint(count)
 
 # Using Data Structures to Model Real-World Things: A Tic-Tac-Toe Board
 
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/6043ad82-5766-4f4c-87a1-b216569b4c29)
 ```
 theBoard = {'top-L': ' ', 'top-M': ' ', 'top-R': ' ',
             'mid-L': ' ', 'mid-M': ' ', 'mid-R': ' ',
             'low-L': ' ', 'low-M': ' ', 'low-R': ' '}
 ```
+* Since the value for every key in theBoard is a single-space string, this dictionary represents a completely clear board.
+
+```
+theBoard = {'top-L': ' ', 'top-M': ' ', 'top-R': ' ',
+            'mid-L': ' ', 'mid-M': ' ', 'mid-R': ' ',
+            'low-L': ' ', 'low-M': ' ', 'low-R': ' '}
+def printBoard(board):
+    print(board['top-L'] + '|' + board['top-M'] + '|' + board['top-R'])
+    print('-+-+-')
+    print(board['mid-L'] + '|' + board['mid-M'] + '|' + board['mid-R'])
+    print('-+-+-')
+    print(board['low-L'] + '|' + board['low-M'] + '|' + board['low-R'])
+    printBoard(theBoard)
+```
+* This will create the blank tic-tac-toe board below:
+```
+| |
+-+-+-
+| |
+-+-+-
+| |
+```
+
+```
+   theBoard = {'top-L': ' ', 'top-M': ' ', 'top-R': ' ', 'mid-L': ' ', 'mid-M': '
+   ', 'mid-R': ' ', 'low-L': ' ', 'low-M': ' ', 'low-R': ' '}
+
+   def printBoard(board):
+       print(board['top-L'] + '|' + board['top-M'] + '|' + board['top-R'])
+       print('-+-+-')
+       print(board['mid-L'] + '|' + board['mid-M'] + '|' + board['mid-R'])
+       print('-+-+-')
+       print(board['low-L'] + '|' + board['low-M'] + '|' + board['low-R'])
+   turn = 'X'
+   for i in range(9):
+❶      printBoard(theBoard)
+        print('Turn for ' + turn + '. Move on which space?')
+❷      move = input()
+❸      theBoard[move] = turn
+❹      if turn == 'X':
+            turn = 'O'
+        else:
+            turn = 'X'
+   printBoard(theBoard)
+```
+* The new code prints out the board at the start of each new turn ❶, gets the active player’s move ❷, updates the game board accordingly ❸, and then swaps the active player ❹ before moving on to the next turn.
+  - This program does not check for when the play has won. 
 
 # Nested Dictionaries and Lists
+
+```
+  allGuests = {'Alice': {'apples': 5, 'pretzels': 12},
+                'Bob': {'ham sandwiches': 3, 'apples': 2},
+                'Carol': {'cups': 3, 'apple pies': 1}}
+
+   def totalBrought(guests, item):
+       numBrought = 0
+❶     for k, v in guests.items():
+❷         numBrought = numBrought + v.get(item, 0)
+       return numBrought
+
+   print('Number of things being brought:')
+   print(' - Apples         ' + str(totalBrought(allGuests, 'apples')))
+   print(' - Cups           ' + str(totalBrought(allGuests, 'cups')))
+   print(' - Cakes          ' + str(totalBrought(allGuests, 'cakes')))
+   print(' - Ham Sandwiches ' + str(totalBrought(allGuests, 'ham sandwiches')))
+   print(' - Apple Pies     ' + str(totalBrought(allGuests, 'apple pies')))
+```
+* Inside the totalBrought() function, the for loop iterates over the key-value pairs in guests ❶. Inside the loop, the string of the guest’s name is assigned to k, and the dictionary of picnic items they’re bringing is assigned to v. If the item parameter exists as a key in this dictionary, it’s value (the quantity) is added to numBrought ❷. If it does not exist as a key, the get() method returns 0 to be added to numBrought.
+* This is an example of how sometimes you need a complex `nested dictionary` setup to achieve your goals. 
 
 # Summary (Copied from Canvas):
 "You learned all about dictionaries in this chapter. Lists and dictionaries are values that can contain multiple values, including other lists and dictionaries. Dictionaries are useful because you can map one item (the key) to another (the value), as opposed to lists, which simply contain a series of values in order. Values inside a dictionary are accessed using square brackets just as with lists. Instead of an integer index, dictionaries can have keys of a variety of data types: integers, floats, strings, or tuples. By organizing a program’s values into data structures, you can create representations of real-world objects. You saw an example of this with a tic-tac-toe board."
