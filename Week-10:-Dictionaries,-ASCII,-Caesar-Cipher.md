@@ -134,11 +134,63 @@ KeyError: 'eggs'
 
 ## The setdefault() Method
 
+Setting a Value with a Key only if the Key Does not Exist:
+```
+spam = {'name': 'Pooka', 'age': 5}
+if 'color' not in spam:
+    spam['color'] = 'black'
+```
+
+The setdefault() method offers a way to do this in one line of code.: 
+```
+>>> spam = {'name': 'Pooka', 'age': 5}
+>>> spam.setdefault('color', 'black')
+'black'
+>>> spam
+{'color': 'black', 'age': 5, 'name': 'Pooka'}
+>>> spam.setdefault('color', 'white')
+'black'
+>>> spam
+{'color': 'black', 'age': 5, 'name': 'Pooka'}
+```
+* Notice how this solves data integrity issues since the .setdefault() will not override the value if the key already exists (as seen with the color white) 
+
+```
+message = 'It was a bright cold day in April, and the clocks were striking thirteen.'
+count = {}
+
+for character in message:
+    count.setdefault(character, 0)
+    count[character] = count[character] + 1
+
+print(count)
+```
+> The program loops over each character in the message variable’s string, counting how often each character appears. The setdefault() method call ensures that the key is in the count dictionary (with a default value of 0) so the program doesn’t throw a KeyError error when count[character] = count[character] + 1 is executed. 
+
 # Pretty Printing
+If you import the `pprint module` into your programs, you’ll have access to the `pprint()` and `pformat()` functions that will “pretty print” a dictionary’s values. 
 
-# Using Data Structures to Model Real-World Things
+```
+import pprint
+message = 'It was a bright cold day in April, and the clocks were striking
+thirteen.'
+count = {}
 
-# A Tic-Tac-Toe Board
+for character in message:
+    count.setdefault(character, 0)
+    count[character] = count[character] + 1
+
+pprint.pprint(count)
+```
+* Try running this compared to the example from the previous section, and you'll see that this has much clearer formatting. 
+
+# Using Data Structures to Model Real-World Things: A Tic-Tac-Toe Board
+
+```
+theBoard = {'top-L': ' ', 'top-M': ' ', 'top-R': ' ',
+            'mid-L': ' ', 'mid-M': ' ', 'mid-R': ' ',
+            'low-L': ' ', 'low-M': ' ', 'low-R': ' '}
+```
 
 # Nested Dictionaries and Lists
 
