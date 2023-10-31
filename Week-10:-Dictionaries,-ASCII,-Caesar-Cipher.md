@@ -1,2 +1,202 @@
-# Dictionaries 
+Feedback - Readings for Week 10 - Dictionaries, Scope
 
+# Dictionaries 
+Dictionaries are like lists except they can hold indexes that use different data types, not just integers. 
+* Indexes for dictionaries are called `keys`, and a key with its associated `value` is called a `key-value pair`.
+* Dictionaries use braces like `{}`
+
+Dictionary Example: 
+```
+myCat = {'size': 'fat', 'color': 'gray', 'disposition': 'loud'}
+```
+* A dictionary is assigned to the variable _myCat_
+* This dictionary’s keys are 'size', 'color', and 'disposition'. The values for these keys are 'fat', 'gray', and 'loud'.
+
+# Dictionaries vs. Lists
+Dictionaries are unordered, unlike lists. Since lists are ordered, when comparing them, they have to be in the same order to be considered equal and therefore "True". This is not the same for Dictionaries, as you can see below: 
+```
+>>> spam = ['cats', 'dogs', 'moose']
+>>> bacon = ['dogs', 'moose', 'cats']
+>>> spam == bacon
+False
+>>> eggs = {'name': 'Zophie', 'species': 'cat', 'age': '8'}
+>>> ham = {'species': 'cat', 'age': '8', 'name': 'Zophie'}
+>>> eggs == ham
+True
+```
+* **This means that Dictionaries Cannot be Sliced like a List Can**
+
+Dictionaries are Powerful. Take the example below:
+```
+❶ birthdays = {'Alice': 'Apr 1', 'Bob': 'Dec 12', 'Carol': 'Mar 4'}
+
+   while True:
+       print('Enter a name: (blank to quit)')
+       name = input()
+       if name == '':
+           break
+
+❷     if name in birthdays:
+❸         print(birthdays[name] + ' is the birthday of ' + name)
+       else:
+           print('I do not have birthday information for ' + name)
+           print('What is their birthday?')
+           bday = input()
+❹         birthdays[name] = bday
+           print('Birthday database updated.')
+```
+You create an initial dictionary and store it in birthdays ❶. You can see if the entered name exists as a key in the dictionary with the in keyword ❷, just as you did for lists. If the name is in the dictionary, you access the associated value using square brackets ❸; if not, you can add it using the same square bracket syntax combined with the assignment operator ❹.
+* **All Data Entered into a Dictionary is Forgotten when the Program is Re-Run**
+
+
+# The keys(), values(), and items() Methods
+There are three dictionary methods that will return list-like values of the dictionary’s keys, values, or both keys and values: `keys(), values(), and items().`
+* Not true lists and cannot be appended using append()
+* However, these methods can be used in for loops: 
+
+```
+>>> spam = {'color': 'red', 'age': 42}
+>>> for v in spam.values():
+        print(v)
+
+red
+42
+
+>>> for k in spam.keys():
+        print(k)
+
+color
+age
+
+>>> for i in spam.items():
+        print(i)
+
+('color', 'red')
+('age', 42)
+```
+* The for loop using .values() .keys() and .items() which iterate through each of those in the order of the dictionary
+* If two or more exact keys exist, only the last key will be printed with the corresponding values (this is because keys of the same name overwrite each other in a dictionary). 
+
+If you want a true list from one of these methods, pass its list-like return value to the list() function:
+```
+>>> spam = {'color': 'red', 'age': 42}
+>>> spam.keys()
+dict_keys(['color', 'age'])
+>>> list(spam.keys())
+['color', 'age']
+```
+
+You can also use the multiple assignment trick in a for loop to assign the key and value to separate variables: 
+```
+>>> spam = {'color': 'red', 'age': 42}
+>>> for k, v in spam.items():
+        print('Key: ' + k + ' Value: ' + str(v))
+
+Key: age Value: 42
+Key: color Value: red
+```
+
+# Checking Whether a Key or Value Exists in a Dictionary
+
+```
+>>> spam = {'name': 'Zophie', 'age': 7}
+>>> 'name' in spam.keys()
+True
+>>> 'Zophie' in spam.values()
+True
+>>> 'color' in spam.keys()
+False
+>>> 'color' not in spam.keys()
+True
+>>> 'color' in spam
+False
+```
+If you ever want to check whether a value is (or isn’t) a key in the dictionary, you can simply use the in (or not in) keyword with the dictionary value itself.
+
+## The get() Method
+
+```
+>>> picnicItems = {'apples': 5, 'cups': 2}
+>>> 'I am bringing ' + str(picnicItems.get('cups', 0)) + ' cups.'
+'I am bringing 2 cups.'
+>>> 'I am bringing ' + str(picnicItems.get('eggs', 0)) + ' eggs.'
+'I am bringing 0 eggs.'
+```
+* Because there is no 'eggs' key in the picnicItems dictionary, the default value 0 is returned by the get() method. Without using get(), the code would have caused an error message, such as in the following example:
+```
+>>> picnicItems = {'apples': 5, 'cups': 2}
+>>> 'I am bringing ' + str(picnicItems['eggs']) + ' eggs.'
+Traceback (most recent call last):
+  File "<pyshell#34>", line 1, in <module>
+    'I am bringing ' + str(picnicItems['eggs']) + ' eggs.'
+KeyError: 'eggs'
+```
+
+## The setdefault() Method
+
+# Pretty Printing
+
+# Using Data Structures to Model Real-World Things
+
+# A Tic-Tac-Toe Board
+
+# Nested Dictionaries and Lists
+
+# Summary (Copied from Canvas):
+"You learned all about dictionaries in this chapter. Lists and dictionaries are values that can contain multiple values, including other lists and dictionaries. Dictionaries are useful because you can map one item (the key) to another (the value), as opposed to lists, which simply contain a series of values in order. Values inside a dictionary are accessed using square brackets just as with lists. Instead of an integer index, dictionaries can have keys of a variety of data types: integers, floats, strings, or tuples. By organizing a program’s values into data structures, you can create representations of real-world objects. You saw an example of this with a tic-tac-toe board."
+
+# Potential Practice for Later (Copied from Canvas): 
+
+Fantasy Game Inventory
+
+You are creating a fantasy video game. The data structure to model the player’s inventory will be a dictionary where the keys are string values describing the item in the inventory and the value is an integer value detailing how many of that item the player has. 
+
+Write a function named displayInventory() that would take any possible “inventory” and display it like the following:
+```
+Inventory:
+12 arrow
+42 gold coin
+1 rope
+6 torch
+1 dagger
+Total number of items: 62
+```
+
+Hint:
+```
+# inventory.py
+stuff = {'rope': 1, 'torch': 6, 'gold coin': 42, 'dagger': 1, 'arrow': 12}
+
+def displayInventory(inventory):
+    print("Inventory:")
+    item_total = 0
+    for k, v in inventory.items():
+        # FILL IN THE CODE HERE
+    print("Total number of items: " + str(item_total))
+
+displayInventory(stuff)
+```
+
+List to Dictionary Function for Fantasy Game Inventory
+
+Write a function named addToInventory(inventory, addedItems), where the inventory parameter is a dictionary representing the player’s inventory (like in the previous project) and the addedItems parameter is a list like dragonLoot. The addToInventory() function should return a dictionary that represents the updated inventory. Note that the addedItems list can contain multiples of the same item. Your code could look something like this:
+```
+def addToInventory(inventory, addedItems):
+    # your code goes here
+
+inv = {'gold coin': 42, 'rope': 1}
+dragonLoot = ['gold coin', 'dagger', 'gold coin', 'gold coin', 'ruby']
+inv = addToInventory(inv, dragonLoot)
+displayInventory(inv)
+```
+
+The previous program (with your displayInventory() function from the previous project) would output the following:
+```
+Inventory:
+45 gold coin
+1 rope
+1 ruby
+1 dagger
+
+Total number of items: 48
+```
