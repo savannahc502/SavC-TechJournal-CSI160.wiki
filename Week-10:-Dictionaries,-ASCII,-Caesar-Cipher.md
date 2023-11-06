@@ -735,4 +735,24 @@ So if you wanted to shift “A” by three spaces, you would do the following:
 * Add 3 to 65, to get 68.
 * Convert the ordinal 68 back to a letter (“D”).
 
-The `chr()` and `ord()` functions can convert between characters and ordinals.
+## The `chr()` and `ord()` functions can convert between characters and ordinals.
+
+```
+1. >>> chr(65)
+2. 'A'
+3. >>> ord('A')
+4. 65
+5. >>> chr(65+8)
+6. 'I'
+7. >>> chr(52)
+8. '4'
+9. >>> chr(ord('F'))
+10. 'F'
+11. >>> ord(chr(68))
+12. 68
+```
+* On line 5, chr(65+8) evaluates to chr(73). If you look at the ASCII table, you can see that 73 is the ordinal for the capital letter “I”.
+* On line 9, chr(ord('F')) evaluates to chr(70) which evaluates to 'F'. The ord() and chr() functions are the opposite of each other.
+
+
+It may be useful to use the isupper() and islower() String Methods in Caesar Cipher. 
