@@ -687,18 +687,6 @@ Video does not work
 
 [[Pig Latin Practice]] 
 
-
-# The main program
-
-print('Type in your sentence to be converted to Pig-Latin!')
-print("Please don't use punctuation or numbers.")
-
-text = input()  
-                  
-print
-print(convert_sentence(text))
-```
-
 ***
 # Caesar Cypher: Intro to ASCII
 
