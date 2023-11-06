@@ -690,5 +690,17 @@ Video does not work
 ***
 # Caesar Cypher: Intro to ASCII
 
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/41a34e97-58a4-4d3e-bc15-fadd9822756a)
+* You can use `ord()` to find the numerical representation of any symbol. 
+
+Each character in ASCII can be represented by 7 bits.  Since a common byte in computers is 8 bits, "extended ASCII" was created that uses all 8 bits.  [You can find a table for ASCII here ](http://www.asciitable.com/)Links to an external site..  Unfortunately, with only 7 bits, ASCII can only represent 128 different symbols.  ASCII was inherently built for English.  It cannot handle the character needs of other languages well.  It turns out that even 256 bits is not even nearly enough to hold all of the characters that modern computers need to handle.
+
+UNICODE
+
+It may seem that 256 symbols is a lot, but it doesn’t provide for accented characters used in languages like French (Français), let alone the Cyrillic or Sanskrit alphabets or the many thousands of symbols used in Chinese and Japanese.
+
+To address that oversight, the International Standards Organization (ISO) eventually devised a system called Unicode, which can represent every character in every known language, with room for future growth. Because Unicode is somewhat wasteful of space for English documents, ISO also defined several “Unicode Transformation Formats” (UTF), the most popular of which is UTF-8.
+* Handled differently between Python 2 vs 3
+
 ***
 # Python and Caesar Cypher 
