@@ -475,8 +475,229 @@ I'm doing fine.
 ''' 
 ```
 
+## Raw Strings
+You can place an r before the beginning quotation mark of a string to make it a raw string. A raw string completely ignores all escape characters and prints any backslash that appears in the string. For example, type the following into the interactive shell:
+
+```
+print(r'That is Carol\'s cat.')
+
+'''
+That is Carol\'s cat.
+'''
+```
+
+## Multiline Strings with Triple Quotes
+You can also create new lines using triple quotes 
+
+```
+print('''Dear Alice,
+Eve's cat has been arrested for catnapping, cat burglary, and extortion.
+Sincerely,
+Bob''')
+
+'''
+Output: 
+Dear Alice,
+Eve's cat has been arrested for catnapping, cat burglary, and extortion.
+Sincerely,
+Bob
+'''
+```
+
+## Indexing and Slicing Strings
+If you specify an index, you’ll get the character at that position in the string. If you specify a range from one index to another, the starting index is included and the ending index is not. That’s why, if spam is 'Hello world!', spam[0:5] is 'Hello'. The substring you get from spam[0:5]will include everything from spam[0] to spam[4], leaving out the space at index 5
+* Slicing a string does not modify the original string.
+
+## The in and not in Operators with String
+The in and not in operators can be used with strings just like with list values. An expression with two strings joined using in or not in will evaluate to a Boolean True or False.
+* Case Sensitive 
+
+## The upper(), lower(), isupper(), and islower() String Methods
+* `upper()`: This method converts all characters in a string to uppercase.
+  * Example: "hello".upper() returns "HELLO".
+* `lower()`: This method converts all characters in a string to lowercase.
+  * Example: "HeLLo".lower() returns "hello".
+* `isupper()`: It checks if all characters in a string are in uppercase.
+  * Example: "HELLO".isupper() returns True, while "Hello".isupper() returns False.
+* `islower()`: It checks if all characters in a string are in lowercase.
+  * Example: "hello".islower() returns True, while "Hello".islower() returns False.
+
+This is good for comparisons:
+```
+print('How are you?')
+feeling = input()
+if feeling.lower() == 'great':
+print('I feel great too.')
+else:
+print('I hope the rest of your day is good.')
+```
+
+## The is X String Methods
+Along with islower() and isupper(), there are several string methods that have names beginning with the word is. These methods return a Boolean value that describes the nature of the string. Here are some common isX string methods:
+* `isalpha()` returns True if the string consists only of letters and is not blank.
+* `isalnum()` returns True if the string consists only of letters and numbers and is not blank.
+* `isdecimal()` returns True if the string consists only of numeric characters and is not blank.
+* `isspace()` returns True if the string consists only of spaces, tabs, and new-lines and is not blank.
+* `istitle()` returns True if the string consists only of words that begin with an uppercase letter followed by only lowercase letters.
+
+This is great for data validation. For example, the following program repeatedly asks users for their age and a password until they provide valid input: 
+```
+while True:
+print('Enter your age:')
+age = input()
+if age.isdecimal():
+break
+print('Please enter a number for your age.')
+while True:
+print('Select a new password (letters and numbers only):')
+password = input()
+if password.isalnum():
+break
+print('Passwords can only have letters and numbers.')
+```
+
+## The startswith() and endswith() String Methods
+The `startswith()` and `endswith()` methods return True if the string value they are called on begins or ends (respectively) with the string passed to the method; otherwise, they return False. 
+* 'Hello world!'.startswith('Hello') > True 
+
+## The join() and split() String Methods
+The `join()` method is useful when you have a list of strings that need to be joined together into a single string value.
+```
+>>> ', '.join(['cats', 'rats', 'bats'])
+'cats, rats, bats'
+>>> ' '.join(['My', 'name', 'is', 'Simon'])
+'My name is Simon'
+>>> 'ABC'.join(['My', 'name', 'is', 'Simon'])
+'MyABCnameABCisABCSimon'
+```
+
+The `split()` method does the opposite: It’s called on a string value and returns a list of strings.You can pass a delimiter string to the split() method to specify a different string to split upon, just like the join() method.  
+```
+>>> 'My name is Simon'.split()
+['My', 'name', 'is', 'Simon']
+```
+or
+```
+>>> 'MyABCnameABCisABCSimon'.split('ABC')
+['My', 'name', 'is', 'Simon']
+>>> 'My name is Simon'.split('m')
+['My na', 'e is Si', 'on']
+```
+
+A common use of split() is to split a multiline string along the newline characters. Enter the following into the interactive shell:
+```
+>>> spam = '''Dear Alice,
+How have you been? I am fine.
+There is a container in the fridge
+that is labeled "Milk Experiment".
+Please do not drink it.
+Sincerely,
+Bob'''
+>>> spam.split('\n')
+['Dear Alice,', 'How have you been? I am fine.', 'There is a container in the
+fridge', 'that is labeled "Milk Experiment".', '', 'Please do not drink it.',
+'Sincerely,', 'Bob']
+```
+Passing split() the argument '\n' lets us split the multiline string stored in spam along the newlines and return a list in which each item corresponds to one line of the string.
+
+## Justifying Text with rjust(), ljust(), and center()
+
+The `rjust()` and `ljust()` string methods return a padded version of the string they are called on, with spaces inserted to justify the text. The first argument to both methods is an integer length for the justified string. 
+```
+>>> 'Hello'.rjust(10)
+' Hello'
+>>> 'Hello'.rjust(20)
+' Hello'
+>>> 'Hello World'.rjust(20)
+' Hello World'
+>>> 'Hello'.ljust(10)
+'Hello '
+```
+> 'Hello'.rjust(10) says that we want to right-justify 'Hello' in a string of total length 10.'Hello' is five characters, so five spaces will be added to its left, giving us a string of 10 characters with 'Hello' justified right.
+
+An optional second argument to rjust() and ljust() will specify a fill character other than a space character: 
+```
+>>> 'Hello'.rjust(20, '*')
+'***************Hello'
+>>> 'Hello'.ljust(20, '-')
+'Hello---------------'
+```
+
+The center() string method works like ljust() and rjust() but centers the text rather than justifying it to the left or right:
+```
+>>> 'Hello'.center(20)
+' Hello '
+>>> 'Hello'.center(20, '=')
+'=======Hello========'
+```
+
+Practical Usage: 
+```
+def printPicnic(itemsDict, leftWidth, rightWidth):
+print('PICNIC ITEMS'.center(leftWidth + rightWidth, '-'))
+for k, v in itemsDict.items():
+print(k.ljust(leftWidth, '.') + str(v).rjust(rightWidth))
+picnicItems = {'sandwiches': 4, 'apples': 12, 'cups': 4, 'cookies': 8000}
+printPicnic(picnicItems, 12, 5)
+printPicnic(picnicItems, 20, 6)
+```
+
+"In this program, we define a printPicnic() method that will take in a dictionary of information and use center(), ljust(), and rjust() to display that information in a neatly aligned table-like format.
+
+The dictionary that we’ll pass to printPicnic() is picnicItems. In picnicItems, we have 4 sandwiches, 12 apples, 4 cups, and 8000 cookies. We want to organize this information into two columns, with the name of the item on the left and the quantity on the right.
+
+To do this, we decide how wide we want the left and right columns to be. Along with our dictionary, we’ll pass these values to printPicnic().
+
+printPicnic() takes in a dictionary, a leftWidth for the left column of a table, and arightWidth for the right column. It prints a title, PICNIC ITEMS, centered above the table. Then, it loops through the dictionary, printing each key-value pair on a line with the key justified left and padded by periods, and the value justified right and padded by spaces.
+
+After defining printPicnic(), we define the dictionary picnicItems and callprintPicnic() twice, passing it different widths for the left and right table columns.
+
+When you run this program, the picnic items are displayed twice. The first time the left column is 12 characters wide, and the right column is 5 characters wide. The second time they are 20 and 6 characters wide, respectively." 
+
+```
+---PICNIC ITEMS--
+sandwiches.. 4
+apples...... 12
+cups........ 4
+cookies..... 8000
+-------PICNIC ITEMS-------
+sandwiches.......... 4
+apples.............. 12
+cups................ 4
+cookies............. 8000
+```
+
+
+## Removing Whitespace with strip(), rstrip(), and lstrip()
+The `strip()` string method will return a new string without any whitespace characters at the beginning or end. The `lstrip()` and `rstrip()` methods will remove whitespace characters from the left and right ends, respectively.
+
+```
+>>> spam = ' Hello World '
+>>> spam.strip()  # Could also specify an argument to remove
+'Hello World'
+>>> spam.lstrip()
+'Hello World '
+>>> spam.rstrip()
+' Hello World'
+```
+
 ***
 # Caesar Cypher: Pig Latin Example
+Video does not work
+
+[[Pig Latin Practice]] 
+
+
+# The main program
+
+print('Type in your sentence to be converted to Pig-Latin!')
+print("Please don't use punctuation or numbers.")
+
+text = input()  
+                  
+print
+print(convert_sentence(text))
+```
 
 ***
 # Caesar Cypher: Intro to ASCII
