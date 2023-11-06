@@ -416,8 +416,64 @@ for key, value in student.items():  # Loops and prints the keys and variables
 # Scope Video
 Video Link: https://www.youtube.com/watch?v=QVdf0LgmICw
 
+```
+'''
+LEGB
+Local, Enclosing, Global, Built-In  --> Order in which variables are checked
+'''
+
+x = "Global x"  # Global Variable
+
+def test():
+   y = 'Local Y'  # Local Variable
+   # print(y)
+   print(x)  # Can call global variable because no local variable for 'x'
+test()
+# print(y)  # This will not work 
+
+```
+
+```
+# x = 'global x' 
+# Can have this commented out or not -- a global x will still be created 
+
+def test(): 
+  global x  # Calling global x
+  x  = 'local x'  # Since we called the global x, this will now overwrite the previous x value
+  print(x)
+
+test()
+print(x)
+```
+
 ***
 # Caesar Cypher: Strings
+
+## Escape Characters
+
+An escape character lets you use characters that are otherwise impossible to put into a string. An escape character consists of a backslash (\) followed by the character you want to add to the string. (Despite consisting of two characters, it is commonly referred to as a singular escape character.) For example, the escape character for a single quote is \'. You can use this inside a string that begins and ends with single quotes. To see how escape characters work, enter the following into the interactive shell:
+```
+spam = 'Say hi to Bob\'s mother.'
+```
+
+| Escape Character | Prints As | 
+| ---------------- | --------- | 
+| `\'` | Single Quote | 
+| `\"` | Double Quote | 
+| `\t`| Tab | 
+| `\n` | Newline (line break) | 
+| `\\` | Backsplash | 
+
+```
+print("Hello there!\nHow are you?\nI\'m doing fine.")
+
+'''
+Output:
+Hello there!
+How are you?
+I'm doing fine.
+''' 
+```
 
 ***
 # Caesar Cypher: Pig Latin Example
