@@ -704,3 +704,35 @@ To address that oversight, the International Standards Organization (ISO) eventu
 
 ***
 # Python and Caesar Cypher 
+
+## Intro to Crytopgraphy
+The science of writing secret codes is called cryptography
+* A secret code system is called a cipher
+* The message that we want to be secret is called the plaintext. 
+* Converting the plaintext into the encoded message is called encrypting the plaintext. The plaintext is encrypted into the ciphertext.
+* If you know about the cipher used to encrypt the message, you can decrypt the ciphertext back to the plaintext. (Decryption is the opposite of encryption.) 
+* Keys are secret values that let you decrypt ciphertext that was encrypted using a specific cipher. Think of the cipher as being like a door lock. You can only unlock it with a particular key.
+  * If you are interested in writing cryptography programs, you may want to check out, “Hacking Secret Ciphers with Python”. It is free to download from http://inventwithpython.com/hacking.
+
+## The Caesar Cipher 
+
+The Caesar Cipher was one of the earliest ciphers ever invented. In this cipher, you encrypt a message by taking each letter in the message (in cryptography, these letters are called symbols because they can be letters, numbers, or any other sign) and replacing it with a “shifted” letter. If you shift the letter A by one space, you get the letter B. If you shift the letter A by two spaces, you get the letter C.
+
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/5a813fa0-80a8-4e22-89b4-06b3dbd3abe9)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-CSI160/assets/113316987/2ab71901-7d60-4165-a4c4-22ed3110dd60)
+
+## ASCII, and Using Numbers for Letters
+
+How do we implement this shifting of the letters as code? We can do this by representing each letter as a number called an ordinal, and then adding or subtracting from this number to form a new ordinal (and a new letter). ASCII (pronounced “ask-ee” and stands for American Standard Code for Information Interchange) is a code that connects each character to a number between 32 and 126.
+
+The capital letters “A” through “Z” have the ASCII numbers 65 through 90. The lowercase letters “a” through “z” have the ASCII numbers 97 through 122. The numeric digits “0” through “9” have the ASCII numbers 48 through 57. Table 14-1 shows all the ASCII characters and ordinals.
+
+Modern computers use UTF-8 instead of ASCII. But UTF-8 is backwards compatible with ASCII, so the UTF-8 ordinals for ASCII characters are the same as ASCII’s ordinals.
+
+So if you wanted to shift “A” by three spaces, you would do the following:
+* Convert “A” to an ordinal (65).
+* Add 3 to 65, to get 68.
+* Convert the ordinal 68 back to a letter (“D”).
+
+The `chr()` and `ord()` functions can convert between characters and ordinals.
