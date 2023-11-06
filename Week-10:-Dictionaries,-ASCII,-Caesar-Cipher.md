@@ -326,6 +326,92 @@ Total number of items: 48
 # Dictionaries Video
 Video Link: https://www.youtube.com/watch?v=daefaLgNkw0
 
+Key Value Pairs: 
+
+```
+student = {'name': 'John', 'age': 25, 'courses': ['Math', 'CompSci']} 
+# Example of key and value pairs 
+
+print(student['name'])
+# Prints John
+
+print(student.get('name'))
+# Another way to print John
+
+# print(student['phone'])
+# Will get an error if a key is called and does not exist 
+
+print(student.get('phone', 'Not Found))
+# Get method will return 'None' instead of an error by default
+# Specified using a comma to return Not Found
+```
+
+Adding to the Dictionary
+
+```
+student = {'name': 'John', 'age': 25, 'courses': ['Math', 'CompSci']} 
+
+student['phone'] = '555-5555'
+print(student.get('phone', 'Not Found))
+# Prints 555-5555 since it was now added to the dictionary 
+
+student['name'] = 'Jane'
+# Name will be changed/updated to Jane instead of John
+
+student.update({'name': 'Jane', 'age': 26, 'phone': 555-5555})
+# This can update and add multiple entries at once
+
+print(student)
+```
+
+
+Deleting from the Dictionary
+
+```
+student = {'name': 'John', 'age': 25, 'courses': ['Math', 'CompSci']} 
+
+del student['age']  # Deletes the key and value pair
+
+print(student)
+```
+
+Deleting from the Dictionary with Pop
+
+```
+student = {'name': 'John', 'age': 25, 'courses': ['Math', 'CompSci']} 
+
+age = student.pop('age')  # Saves the value in a variable of the machine key name
+
+print(student)
+print(age)
+```
+
+Printing the Keys and Values
+
+```
+student = {'name': 'John', 'age': 25, 'courses': ['Math', 'CompSci']} 
+
+print(len(student))  # Returns the value of all the keys
+
+print(student.keys())  # Prints the keys of the dictionary
+print(student.values())  # Prints the values of the dictionary
+print(student.items())  # Prints the keys and values of the dictionary
+```
+
+Looping Through Dictionaries 
+
+```
+student = {'name': 'John', 'age': 25, 'courses': ['Math', 'CompSci']} 
+
+for key in student:   # Loops and prints just the keys
+   print(key)
+
+
+for key, value in student.items():  # Loops and prints the keys and variables
+   print(key, value) 
+
+```
+
 ***
 # Scope Video
 Video Link: https://www.youtube.com/watch?v=QVdf0LgmICw
