@@ -446,6 +446,36 @@ test()
 print(x)
 ```
 
+Chat GPT Code: 
+```
+# Global variable
+global_var = 10
+
+def enclosing_scope():
+    # Enclosing variable
+    enclosing_var = 20
+
+    def local_scope():
+        # Local variable
+        local_var = 30
+
+        print("Inside local_scope: local_var =", local_var)
+        print("Inside local_scope: enclosing_var =", enclosing_var)
+        print("Inside local_scope: global_var =", global_var)
+        print("Inside local_scope: built_in_var =", len('hello'))  # Using a built-in function
+
+    local_scope()
+
+    print("Inside enclosing_scope: enclosing_var =", enclosing_var)
+    print("Inside enclosing_scope: global_var =", global_var)
+    print("Inside enclosing_scope: built_in_var =", abs(-5))  # Using a built-in function
+
+print("Outside all functions: global_var =", global_var)
+print("Outside all functions: built_in_var =", max([3, 7, 1]))  # Using a built-in function
+
+enclosing_scope()
+```
+
 ***
 # Caesar Cypher: Strings
 
