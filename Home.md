@@ -137,6 +137,9 @@ Code for Week 6:
 
 * [Week 10 Class Notes: dictionaries.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/dictionaries.py) 
 
+
+## [[Week 11: Files, Functions and Error Handling]]
+
 ***
 
 Useful Links: 
