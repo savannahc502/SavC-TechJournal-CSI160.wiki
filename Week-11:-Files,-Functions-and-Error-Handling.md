@@ -120,3 +120,69 @@ NameError: HiThere
 # Functions (Advanced) Video
 Video Link: https://youtu.be/9Os0o3wzS_I
 
+```
+def hello_func(greeting, name='You'):
+   return '{}, {} Function.'.format)(greeting, name)
+
+print(hello_func('Hi'))
+print(hello_func('Hi', name='Corey'))
+```
+
+```
+def student_info(*args, **kwargs):
+   print(args)
+   print(kwargs)
+
+student_info('Math', 'Art', name='John', age=22)
+```
+
+```
+def student_info(*args, **kwargs):
+   print(args)
+   print(kwargs)
+
+courses = ['Math, 'Art']
+info = {'name': 'John', 'age': 22}
+
+student_info(*courses, **info)
+```
+
+
+***
+
+# File Input/Output (I/O)
+
+Video Link for File I/O: https://youtu.be/Uh2ebFW8OYM
+
+Chapter 14 from Introducing Python 2nd Edition: Files and Dictionaries 
+* Everything listed below is copied from this!!!
+
+```
+fileobj = open( filename, mode )
+```
+
+Here’s a brief explanation of the pieces of this call:
+* fileobj is the file object returned by open()
+* filename is the string name of the file
+* mode is a string indicating the file’s type and what you want to do with it
+
+The first letter of mode indicates the operation:
+* r means read.
+* w means write. If the file doesn’t exist, it’s created. If the file does exist, it’s overwritten.
+* x means write, but only if the file does not already exist.
+* a means append (write after the end) if the file exists.
+
+The second letter of mode is the file’s type:
+* t (or nothing) means text.
+* b means binary.
+
+After opening the file, you call functions to read or write data. Last, you need to close the file to ensure that any writes complete, and that memory is freed. Later, you’ll see how to use with to automate this for you.
+
+This program opens a file called oops.txt and closes it without writing anything. This would create an empty file:
+
+```
+>>> fout = open('oops.txt', 'wt')
+>>> fout.close()
+```
+
+Champlain College Library Book Link: https://learning-oreilly-com.cobalt.champlain.edu/library/view/introducing-python-2nd/9781492051374/ch14.html#file_seek
