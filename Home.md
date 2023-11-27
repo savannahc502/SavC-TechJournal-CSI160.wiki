@@ -103,6 +103,7 @@ Code for Week 5:
 Code for Week 6: 
 * [Class Notes: loops.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/loops.py)
   - While and For Loops 
+  - [conditionals_loops.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/conditionals_loops.py)
 * [Class Notes: more_list_methods.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/more_list_methods.py)
   - Appends and Tuples 
 
