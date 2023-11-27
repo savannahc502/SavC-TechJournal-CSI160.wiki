@@ -150,6 +150,7 @@ Code for Week 6:
 
 * [Week 11 Class Notes: try_except.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/try_except.py)
   -  `except Exception as e` loop
+* [Week 11 Class Notes: scope.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/scope.py)
 * [Week 10/11 Lab: password_manager.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/password_manager.py)
 
 ## [[Week 12/13: JSON and File Manipulation]]
