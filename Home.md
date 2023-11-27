@@ -132,13 +132,28 @@ Code for Week 6:
   - Importing Modules like Replit
   - F_Strings and the Modulo Operator
 * [Week 9 Class Notes: reviewfunctions.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/reviewfunctions.py)
+* [Week 9 Class Notes: tictactoe_classnotes.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/pig_latin_code_complete.py)
+* [Week 9 Lab: tictactoe_mine.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/tictactoe_mine.py)
 
 ## [[Week 10: Dictionaries, ASCII, Caesar Cipher]]
 
 * [Week 10 Class Notes: dictionaries.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/dictionaries.py) 
+  - Using a loop to extract keys, values, and pairs (using items).
+  - Manipulating the content of dictionaries and sorting them
+* [Week 10 Class Notes: pig_latin_code_complete.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/pig_latin_code_complete.py)
+  - [pig_latin_code_incomplete.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/pig_latin_code_incomplete.py)
+* [Week 10 Class Exercise: dictionary_classwork.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/dictionary_classwork.py)
+  - Was not able to complete in allotted time 
 
 
 ## [[Week 11: Files, Functions and Error Handling]]
+
+* [Week 11 Class Notes: try_except.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/try_except.py)
+  -  `except Exception as e` loop
+* [Week 10/11 Lab: password_manager.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/password_manager.py)
+
+## [[Week 12/13: JSON and File Manipulation]]
+* insert class notes input_output.py
 
 ***
 
