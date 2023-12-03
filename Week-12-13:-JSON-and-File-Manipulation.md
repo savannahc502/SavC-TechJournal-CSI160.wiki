@@ -21,3 +21,34 @@ The json module can translate between string and JSON.
 * Pass JSON data into `json.loads()` to translate to string 
   * Python dictionaries are not ordered, so the key-value pairs may appear in a different order when you print the dictionary translation of JSON
 * `json.dumps()` translates a python value into a string of JSON
+
+Weather JSON Exercise: 
+* [Week 12 JSON Weather Data Not Complete Exercise](https://docs.google.com/document/d/1pAUgXXQajrnxGm2kzglbAKqN13pGgNC9z1k8SyRtMUE/edit?usp=sharing )
+* [Complete Code](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/JSON%20Weather.py)
+  - To run the program, use the CLI and type something like `"JSON Weather.py" San Francisco, CA` from the right directory 
+  - Won't work without the key for the API URL, but it's a good example. 
+
+*** 
+# JSON Videos Notes: Request Module
+* `import requests`
+* `requests.get()`
+* `insertvariable.json()`
+
+Use Case: 
+```
+import requests
+
+url = 'https://api.randomuser.me/'
+
+# Get the response from the web server
+response = requests.get(url)
+# Extract the json data from the response
+random_user = response.json()
+```
+
+Manual way to get the first name from the API above: 
+```
+first_name = random_user['results'][0]['name']['first']
+```
+* You can use a json viewer website to better visualize the path of nested lists and dictionary indexes you will need to request from. 
+  - Remember list indexes start at 0!
