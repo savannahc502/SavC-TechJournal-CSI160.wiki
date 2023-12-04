@@ -69,4 +69,7 @@ for i, user in enumerate(random_users['results']):
 
 LetsGoWally2023!
 ***
-https://youtu.be/VBokjWj_cEA
+
+Advanced tricks and elegant techniques: https://youtu.be/VBokjWj_cEA
+
+***
