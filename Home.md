@@ -159,6 +159,7 @@ Code for Week 6:
 * insert class notes input_output.py
 
 ***
+## [[Week 14: Unicode]]
 
 Useful Links: 
 * https://progate.com/python/study/1/1#/2
