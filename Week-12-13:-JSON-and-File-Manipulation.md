@@ -69,7 +69,7 @@ for i, user in enumerate(random_users['results']):
 
 LetsGoWally2023!
 ***
-
-Advanced tricks and elegant techniques: https://youtu.be/VBokjWj_cEA
-
-***
+Extra Videos to Watch: 
+* Advanced tricks and elegant techniques: https://youtu.be/VBokjWj_cEA
+* More about Web Page Requests: https://youtu.be/tb8gHvYlCFs
+* List Slicing and List Comprehensions: https://youtu.be/HobjHIpLhZk
