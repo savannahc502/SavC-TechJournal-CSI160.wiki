@@ -38,7 +38,7 @@ Use Case:
 ```
 import requests
 
-url = 'https://api.randomuser.me/'
+url = 'https://randomuser.me/api'
 
 # Get the response from the web server
 response = requests.get(url)
@@ -52,3 +52,21 @@ first_name = random_user['results'][0]['name']['first']
 ```
 * You can use a json viewer website to better visualize the path of nested lists and dictionary indexes you will need to request from. 
   - Remember list indexes start at 0!
+* You can also can use the python console in PyCharm to better visualize the indexing. 
+  - 
+
+Change the url in the above to `url = 'https://randomuser.me/api?results=50'`to get 50 users. Then you can iterate throughout like so: 
+```
+for user in random_users['results']:
+  print(user['name']['first'], user['name']['last'])
+```
+
+You could also do: 
+```
+for i, user in enumerate(random_users['results']):
+  print(i, user['name']['first'], user['name']['last'])
+```
+
+LetsGoWally2023!
+***
+https://youtu.be/VBokjWj_cEA
