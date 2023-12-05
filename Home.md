@@ -161,6 +161,8 @@ Code for Week 6:
 ***
 ## [[Week 14: Unicode]]
 
+***
+
 Useful Links: 
 * https://progate.com/python/study/1/1#/2
 * https://www.geeksforgeeks.org/
