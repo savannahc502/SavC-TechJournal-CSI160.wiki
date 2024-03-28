@@ -177,16 +177,20 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 
 [[Reading 10: Dictionaries]]
 
-* [Week 10 Class Notes: dictionaries.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/dictionaries.py) 
-  - Using a loop to extract keys, values, and pairs (using items).
-  - Manipulating the content of dictionaries and sorting them
-* [Week 10 Class Notes: pig_latin_code_complete.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/pig_latin_code_complete.py)
-  - [pig_latin_code_incomplete.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/pig_latin_code_incomplete.py)
-* [Week 10 Class Exercise: dictionary_classwork.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/dictionary_classwork.py)
-  - Was not able to complete in allotted time 
+[Week 10 Class Notes: dictionaries.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/dictionaries.py) 
+* Using a loop to extract keys, values, and pairs (using items).
+* Manipulating the content of dictionaries and sorting them
 
+[Week 10 Class Notes: pig_latin_code_complete.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/pig_latin_code_complete.py)
+* [pig_latin_code_incomplete.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/pig_latin_code_incomplete.py)
 
-## [[Week 11: Files, Functions and Error Handling]]
+[Week 10 Class Exercise: dictionary_classwork.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/dictionary_classwork.py)
+* Was not able to complete in allotted time 
+
+***
+# [[Week 11: Files, Functions and Error Handling]]
+
+[[Reading 11: Error Handling]]
 
 * [Week 11 Class Notes: try_except.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/try_except.py)
   -  `except Exception as e` loop
