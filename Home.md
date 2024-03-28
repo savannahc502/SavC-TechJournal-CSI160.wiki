@@ -25,7 +25,10 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 [Week 2 Lab: conversation with a computer.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/conversation%20with%20a%20computer.py) 
 * Print and Input Statements
 
-## [[Week 3: Functions & Binary / Hex Number Systems]]
+***
+# [[Week 3: Functions & Binary / Hex Number Systems]]
+
+[[Reading 3: Functions]]
 * How to Comment Functions
 * Math Module and Built-in Functions Documentation Links
 * Binary and Hex Conversion Explanations
