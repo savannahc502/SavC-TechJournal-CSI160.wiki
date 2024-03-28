@@ -152,20 +152,28 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 * While loop and if statements 
 
 ***
-# [[Week 8/9: Midterm and Two Dimensional Lists]]
-* [Week 8 Class Notes: review_lists_class_solutions.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/review_lists_class_solutions.py)
-  - Review of lists 
-  - Lists with for loop and if statements 
-* [Week 8 Class Notes: nested_lists.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/nested_lists.py)
-  - Nested lists 
-* [Week 9 Class Notes: strings.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/strings.py) 
-  - Importing Modules like Replit
-  - F_Strings and the Modulo Operator
-* [Week 9 Class Notes: reviewfunctions.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/reviewfunctions.py)
-* [Week 9 Class Notes: tictactoe_classnotes.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/pig_latin_code_complete.py)
-* [Week 9 Lab: tictactoe_mine.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/tictactoe_mine.py)
+# Week 8/9: Midterm and Two Dimensional Lists
 
-## [[Week 10: Dictionaries, ASCII, Caesar Cipher]]
+[[Reading 8: Two Dimensional Lists]]
+
+[Week 8 Class Notes: review_lists_class_solutions.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/review_lists_class_solutions.py)
+* Review of lists 
+* Lists with for loop and if statements 
+
+[Week 8 Class Notes: nested_lists.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/nested_lists.py)
+ 
+[Week 9 Class Notes: strings.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/strings.py) 
+* Importing Modules like Replit
+* F_Strings and the Modulo Operator
+
+[Week 9 Class Notes: reviewfunctions.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/reviewfunctions.py)
+
+[Week 9 Class Notes: tictactoe_classnotes.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/pig_latin_code_complete.py)
+
+[Week 9 Lab: tictactoe_mine.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/tictactoe_mine.py)
+
+***
+# [[Week 10: Dictionaries, ASCII, Caesar Cipher]]
 
 * [Week 10 Class Notes: dictionaries.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/dictionaries.py) 
   - Using a loop to extract keys, values, and pairs (using items).
