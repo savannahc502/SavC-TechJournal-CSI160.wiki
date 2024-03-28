@@ -60,9 +60,6 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 * Binary Boolean Operators 
 * If, Else, and Elif Statements
 
-[Class Notes: conditionals.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/conditionals.py)
-* Working with if conditional statements with input and functions 
-
 [Week 4 Lab Part 1: lab4gradepercent_letter.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab4gradepercent_letter.py)
 * This program converts a grade percentage into a letter grade using if statements. 
 
@@ -82,6 +79,9 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 [Class_Exercise1.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/Class_Exercise1.py)
 * This file can convert binary, hexadecimal, and base-10 integer inputs into each other.
 
+[Class Notes: conditionals.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/conditionals.py)
+* Working with if conditional statements with input and functions 
+
 ***
 # Week 5: Lists
 
@@ -96,18 +96,20 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 * References, Passing References
 * copy() and deepcopy() functions. 
 
-Code for Week 5:
-* [Class Notes: lists.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lists.py)
-  - Lists: empty lists, list concatenation, replacing indexes, removing indexes, deleting indexes, list sorting. 
-* [Class Notes: lab5_classhelp.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab5_classhelp.py)
-  - Pre-notes on domain name extractor 
-* [Week 5 Lab: lab5_listprograms.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab5_listprograms.py)
-  - For loop practice
-  - List Practice
-  - Find function using indexing (domain name extractor) 
-  - Modulous If Statements
+[Week 5 Lab: lab5_listprograms.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/)
+* For loop practice
+* List Practice
+* Find function using indexing (domain name extractor) 
+* Modulous If Statements
 
-## [[Weel 6: Iterative Control Structures]]
+[Class Notes: lists.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lists.py)
+* Lists: empty lists, list concatenation, replacing indexes, removing indexes, deleting indexes, list sorting. 
+
+[Class Notes: lab5_classhelp.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab5_classhelp.py)
+* Pre-notes on domain name extractor 
+
+***
+# [[Weel 6: Iterative Control Structures]]
 * While Loops 
 * for Loops and the range() function 
 * Starting, Stopping, and Stepping Arguments to range() 
