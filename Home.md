@@ -11,11 +11,11 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 
 ***
 # Week 2: Introduction to Python
+
+[[Reading 2: Python Basics]]
 * Python Basics -- values, math operators
 * String Concatenation and Replication 
 * Storing Values in Variables and Name Rules
-
-[[Reading 2: Python Basics]]
 
 Code for Week 2: 
 * [Class Notes: introduction.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/introduction.py)
