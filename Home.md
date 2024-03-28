@@ -110,6 +110,8 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 
 ***
 # [[Weel 6: Iterative Control Structures]]
+
+[[Reading 6: Loops and Lists]]
 * While Loops 
 * for Loops and the range() function 
 * Starting, Stopping, and Stepping Arguments to range() 
