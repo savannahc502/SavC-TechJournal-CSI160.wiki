@@ -2,10 +2,10 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 
 ***
 
-## [[Class Notes]]
+# [[Class Notes]]
 
 
-## [[Week 1: Problem Solving and Algorithmic Thinking]]
+# Week 1: Problem Solving and Algorithmic Thinking
 
 [[Reading 1: Why Python and Algorithms]]
 
