@@ -17,39 +17,45 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 * String Concatenation and Replication 
 * Storing Values in Variables and Name Rules
 
+[Week 2 Lab: conversation with a computer.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/conversation%20with%20a%20computer.py) 
+* Print and Input Statements
+
 [Class Notes: introduction.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/introduction.py)
 * Block Quotes
 * Four Basic Data Types
 * Basic Functions 
 
-[Week 2 Lab: conversation with a computer.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/conversation%20with%20a%20computer.py) 
-* Print and Input Statements
-
 ***
-# [[Week 3: Functions & Binary / Hex Number Systems]]
+# Week 3: Functions & Binary / Hex Number Systems
 
 [[Reading 3: Functions]]
 * How to Comment Functions
 * Math Module and Built-in Functions Documentation Links
 * Binary and Hex Conversion Explanations
 
-Code for Week 3:
-* [Class Notes: Functions.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/Functions.py)
-  - Basic introduction to functions
-  - Global and Local Variables
-* [Class Notes: binaryhexadeximalnumbers.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/binaryhexadeximalnumbers.py)
-  - Binary and Hexadecimal Basic Operations 
-* [Class Notes: math_stuff.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/math_stuff.py)
-  - Using the math module 
-  - Pi number 
-  - Hex and Bin Conversion
-* [Class Notes: return_value.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/return_value.py)
-  - Using "return" in a Function
-* [Week 3 Lab: functions_lab3.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/functions_lab3.py)
-  - Creating some of my own functions with simple return statements
-  - Mostly practice with user input being passed to parameters 
+[Week 3 Lab: functions_lab3.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/functions_lab3.py)
+* Creating some of my own functions with simple return statements
+* Mostly practice with user input being passed to parameters 
 
-## [[Week 4: Decision Structures]] 
+[Class Notes: Functions.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/Functions.py)
+* Basic introduction to functions
+* Global and Local Variables
+
+[Class Notes: binaryhexadeximalnumbers.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/binaryhexadeximalnumbers.py)
+* Binary and Hexadecimal Basic Operations 
+
+[Class Notes: math_stuff.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/math_stuff.py)
+* Using the math module 
+* Pi number 
+* Hex and Bin Conversion
+
+[Class Notes: return_value.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/return_value.py)
+* Using "return" in a Function
+
+***
+# Week 4: Decision Structures
+
+[[Reading 4: If Else]]
 * Comparison Operators
 * Binary Boolean Operators 
 * If, Else, and Elif Statements
