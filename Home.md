@@ -192,17 +192,24 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 
 [[Reading 11: Error Handling]]
 
-* [Week 11 Class Notes: try_except.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/try_except.py)
-  -  `except Exception as e` loop
-* [Week 11 Class Notes: scope.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/scope.py)
-* [Week 11 Class Notes: data_validation.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/data_validation.py)
-* [Week 10/11 Lab: password_manager.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/password_manager.py)
+[Week 11 Class Notes: try_except.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/try_except.py)
+* `except Exception as e` loop
 
-## [[Week 12/13: JSON and File Manipulation]]
-* insert class notes input_output.py
+[Week 11 Class Notes: scope.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/scope.py)
+
+[Week 11 Class Notes: data_validation.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/data_validation.py)
+
+[Week 10/11 Lab: password_manager.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/password_manager.py)
+
+***
+# [[Week 12/13: JSON and File Manipulation]]
+
+[[Reading 13: JSON]]
 
 ***
 ## [[Week 14: Unicode]]
+
+[[Reading 14: Unicode]]
 
 ***
 
