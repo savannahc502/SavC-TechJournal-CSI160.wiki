@@ -207,7 +207,7 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 [[Reading 13: JSON]]
 
 ***
-## [[Week 14: Unicode]]
+# Week 14: Unicode
 
 [[Reading 14: Unicode]]
 
