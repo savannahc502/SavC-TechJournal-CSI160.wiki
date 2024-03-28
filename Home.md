@@ -188,7 +188,7 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 * Was not able to complete in allotted time 
 
 ***
-# [[Week 11: Files, Functions and Error Handling]]
+# Week 11: Files, Functions and Error Handling
 
 [[Reading 11: Error Handling]]
 
