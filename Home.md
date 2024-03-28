@@ -173,7 +173,9 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 [Week 9 Lab: tictactoe_mine.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/tictactoe_mine.py)
 
 ***
-# [[Week 10: Dictionaries, ASCII, Caesar Cipher]]
+# Week 10: Dictionaries, ASCII, Caesar Cipher
+
+[[Reading 10: Dictionaries]]
 
 * [Week 10 Class Notes: dictionaries.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/dictionaries.py) 
   - Using a loop to extract keys, values, and pairs (using items).
