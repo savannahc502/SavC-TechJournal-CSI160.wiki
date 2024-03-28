@@ -109,7 +109,7 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 * Pre-notes on domain name extractor 
 
 ***
-# [[Weel 6: Iterative Control Structures]]
+# Week 6: Iterative Control Structures
 
 [[Reading 6: Loops and Lists]]
 * While Loops 
@@ -121,13 +121,14 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 * Multiple Assignment Trick 
 * Augmented Assignment Operators (like +=) 
 
-Code for Week 6: 
-* [Class Notes: loops.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/loops.py)
-  - While and For Loops 
-  - [conditionals_loops.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/conditionals_loops.py)
-* [Class Notes: more_list_methods.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/more_list_methods.py)
-  - Appends and Tuples 
+[Class Notes: loops.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/loops.py)
+* While and For Loops 
+* [conditionals_loops.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/conditionals_loops.py)
 
+[Class Notes: more_list_methods.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/more_list_methods.py)
+* Appends and Tuples 
+
+***
 ## Week 7: Reviewing
 * [Class Notes and Self Exercise: lists_review.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/review_lists.py)
   - Use case of enumerate function
