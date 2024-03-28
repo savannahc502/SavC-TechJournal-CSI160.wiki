@@ -17,14 +17,13 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 * String Concatenation and Replication 
 * Storing Values in Variables and Name Rules
 
-Code for Week 2: 
-* [Class Notes: introduction.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/introduction.py)
-  - Block Quotes
-  - Four Basic Data Types
-  - Basic Functions 
-* [Week 2 Lab: conversation with a computer.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/conversation%20with%20a%20computer.py) 
-  - Print and Input Statements
+[Class Notes: introduction.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/introduction.py)
+* Block Quotes
+* Four Basic Data Types
+* Basic Functions 
 
+[Week 2 Lab: conversation with a computer.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/conversation%20with%20a%20computer.py) 
+* Print and Input Statements
 
 ## [[Week 3: Functions & Binary / Hex Number Systems]]
 * How to Comment Functions
