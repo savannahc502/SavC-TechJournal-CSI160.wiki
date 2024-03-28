@@ -202,7 +202,7 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 [Week 10/11 Lab: password_manager.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/password_manager.py)
 
 ***
-# [[Week 12/13: JSON and File Manipulation]]
+# Week 12/13: JSON and File Manipulation
 
 [[Reading 13: JSON]]
 
