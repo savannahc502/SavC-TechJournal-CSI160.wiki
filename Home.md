@@ -60,25 +60,32 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 * Binary Boolean Operators 
 * If, Else, and Elif Statements
 
-Code for Week 4:
-* [Class Notes: conditionals.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/conditionals.py)
-  - Working with if conditional statements with input and functions 
-* [Week 4 Lab Part 1: lab4gradepercent_letter.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab4gradepercent_letter.py)
-  - This program converts a grade percentage into a letter grade using if statements. 
-* [Week 4 Lab Part 2: lab4guessinggame.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab4guessinggame.py)
-  - Basic guessing game with if statement with one guess allowed. 
-* [Week 4 Lab Part 3: lab4hebrewcalendar.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab4hebrewcalendar.py)
-  - Computes if a given year is a leap year in the Hebrew Calendar
-  - Modulus Operator (%) 
-* [Week 4 Lab Part 4: lab4sums.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab4sums.py)
-  - This program asks for two numbers and determines if the sum is less than or greater than 100.
-* [Week 4 Lab Part 5: lab4votingtest.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab4votingtest.py)
-  - This program runs a simple if/then statement that determines if the user is of the legal voting age of 18+.
-* [Class_Exercise1.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/Class_Exercise1.py)
-  - This file can convert binary, hexadecimal, and base-10 integer inputs into each other.
+[Class Notes: conditionals.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/conditionals.py)
+* Working with if conditional statements with input and functions 
 
+[Week 4 Lab Part 1: lab4gradepercent_letter.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab4gradepercent_letter.py)
+* This program converts a grade percentage into a letter grade using if statements. 
 
-## [[Week 5: Lists]]
+[Week 4 Lab Part 2: lab4guessinggame.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab4guessinggame.py)
+* Basic guessing game with if statement with one guess allowed. 
+
+[Week 4 Lab Part 3: lab4hebrewcalendar.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab4hebrewcalendar.py)
+* Computes if a given year is a leap year in the Hebrew Calendar
+* Modulus Operator (%) 
+
+[Week 4 Lab Part 4: lab4sums.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab4sums.py)
+* This program asks for two numbers and determines if the sum is less than or greater than 100.
+
+[Week 4 Lab Part 5: lab4votingtest.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/lab4votingtest.py)
+* This program runs a simple if/then statement that determines if the user is of the legal voting age of 18+.
+
+[Class_Exercise1.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/Class_Exercise1.py)
+* This file can convert binary, hexadecimal, and base-10 integer inputs into each other.
+
+***
+# Week 5: Lists
+
+[[Reading 5: Lists and Methods]]
 * Lists vs. Tuples 
 * Negative Indexs, Sublists with Slices
 * Changing Values in a List with Indexes
