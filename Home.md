@@ -4,7 +4,7 @@ Headers link to reading notes, and each header is followed by links to the codes
 
 ***
 
-## [[Class Notes CSI-160 FL23]]
+## [[Class Notes]]
 
 
 ## [[Week 1: Problem Solving and Algorithmic Thinking]]
