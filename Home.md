@@ -7,6 +7,9 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 
 ## [[Week 1: Problem Solving and Algorithmic Thinking]]
 
+[[Reading 1: Why Python and Algorithms]]
+
+[[Maze Algorithms Lab]]
 
 ## [[Week 2: Introduction to Python]]
 * Python Basics -- values, math operators
