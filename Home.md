@@ -1,15 +1,20 @@
+# Introduction
 Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes from Champlain College's CSI-160 class. Some material may be copied from my notes, textbooks, online sources, and Champlain College's materials. 
-> [[Class Lecture Notes]]
+* [[Class Lecture Notes]]
+
+***Highlight: Final Project***
+* [final_subnetcalculator.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/final_subnetcalculator.py)
+* For my final project I was tasked with creating a single Python program that utilized all the skills learned in this course. I decided to create an IPv4 Subnetting Calculator inspired by the functionality of the website I use for my Cybersecurity Networking classes: https://www.calculator.net/ip-subnet-calculator.html
 
 ***
-# Week 1: Problem Solving and Algorithmic Thinking
+## Week 1: Problem Solving and Algorithmic Thinking
 
 [[Reading 1: Why Python and Algorithms]]
 
 [[Maze Algorithms Lab]]
 
 ***
-# Week 2: Introduction to Python
+## Week 2: Introduction to Python
 
 [[Reading 2: Python Basics]]
 * Python Basics -- values, math operators
@@ -25,7 +30,7 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 * Basic Functions 
 
 ***
-# Week 3: Functions & Binary / Hex Number Systems
+## Week 3: Functions & Binary / Hex Number Systems
 
 [[Reading 3: Functions]]
 * How to Comment Functions
@@ -52,7 +57,7 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 * Using "return" in a Function
 
 ***
-# Week 4: Decision Structures
+## Week 4: Decision Structures
 
 [[Reading 4: If Else]]
 * Comparison Operators
@@ -82,7 +87,7 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 * Working with if conditional statements with input and functions 
 
 ***
-# Week 5: Lists
+## Week 5: Lists
 
 [[Reading 5: Lists and Methods]]
 * Lists vs. Tuples 
@@ -108,7 +113,7 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 * Pre-notes on domain name extractor 
 
 ***
-# Week 6: Iterative Control Structures
+## Week 6: Iterative Control Structures
 
 [[Reading 6: Loops and Lists]]
 * While Loops 
@@ -128,7 +133,7 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 * Appends and Tuples 
 
 ***
-# Week 7: Reviewing
+## Week 7: Reviewing
 
 [Class Notes and Self Exercise: lists_review.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/Week7/review_lists.py)
 * Use case of enumerate function
@@ -151,7 +156,7 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 * While loop and if statements 
 
 ***
-# Week 8/9: Midterm and Two Dimensional Lists
+## Week 8/9: Midterm and Two Dimensional Lists
 
 [[Reading 8: Two Dimensional Lists]]
 
@@ -172,7 +177,7 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 [Week 9 Lab: tictactoe_mine.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/Week9/tictactoe_mine.py)
 
 ***
-# Week 10: Dictionaries, ASCII, Caesar Cipher
+## Week 10: Dictionaries, ASCII, Caesar Cipher
 
 [[Reading 10: Dictionaries]]
 
@@ -187,7 +192,7 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 * Was not able to complete in allotted time 
 
 ***
-# Week 11: Files, Functions and Error Handling
+## Week 11: Files, Functions and Error Handling
 
 [[Reading 11: Error Handling]]
 
@@ -201,7 +206,7 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 [Week 10/11 Lab: password_manager.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/Week11/password_manager.py)
 
 ***
-# Week 12/13: JSON and File Manipulation
+## Week 12/13: JSON and File Manipulation
 
 [[Reading 13: JSON]]
 
@@ -210,13 +215,13 @@ Welcome to the SavC-TechJournal-CSI160 wiki! This chronicles my labs and notes f
 [Week 12 Lab: json_lab.py](https://github.com/savannahc502/SavC-TechJournal-CSI160/blob/main/Week12/json_lab.py)
 
 ***
-# Week 14: Unicode
+## Week 14: Unicode
 
 [[Reading 14: Unicode]]
 
 ***
 
-Useful Links: 
+## Useful Links: 
 * https://progate.com/python/study/1/1#/2
 * https://www.geeksforgeeks.org/
 * https://www.w3schools.com/python/
